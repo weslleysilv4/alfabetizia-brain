@@ -11,14 +11,10 @@
             "id": "2e781bd55cc127e0",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "wiki/fontes/web-vandermeer-2024-eeg-handwriting-tablet.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "web-vandermeer-2024-eeg-handwriting-tablet"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
             }
           }
         ]
@@ -94,7 +90,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "wiki/fontes/web-vandermeer-2024-eeg-handwriting-tablet.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +99,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Links inversos para web-vandermeer-2024-eeg-handwriting-tablet"
+              "title": "Links inversos"
             }
           },
           {
@@ -113,12 +108,11 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "wiki/fontes/web-vandermeer-2024-eeg-handwriting-tablet.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Links de saída para web-vandermeer-2024-eeg-handwriting-tablet"
+              "title": "Links de saída"
             }
           },
           {
@@ -156,13 +150,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "wiki/fontes/web-vandermeer-2024-eeg-handwriting-tablet.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Sumário de web-vandermeer-2024-eeg-handwriting-tablet"
+              "title": "Sumário"
             }
           }
         ]
@@ -185,11 +178,23 @@
   },
   "active": "2e781bd55cc127e0",
   "lastOpenFiles": [
-    "wiki/fontes/web-sherwin-nielsen-2019-ux-criancas.md",
+    "wiki/decisoes/progressao-curricular-fonemas-palavras.md",
+    "wiki/decisoes/feedback-de-voz-incentivo.md",
+    "wiki/decisoes/fluxo-apresentacao-modo-jogos-de-som.md",
+    "wiki/decisoes/fluxo-apresentacao-palavra-modo-tracar.md",
+    "wiki/decisoes/interacao-tactil-tracado-pontilhado.md",
+    "wiki/decisoes/interface-infantil-toque-tipografia.md",
+    "wiki/decisoes/dispositivo-alvo-tablet-touch.md",
+    "wiki/problematica.md",
+    "wiki/fontes/web-chmiliar-2017-ipad-tracing-pre-escolar.md",
     "wiki/fontes/web-kiefer-2015-handwriting-vs-typing-preescolar.md",
     "wiki/fontes/web-vandermeer-2024-eeg-handwriting-tablet.md",
-    "wiki/fontes/web-bretz-2025-tracado-pre-escolar.md",
+    "wiki/fontes/web-sherwin-nielsen-2019-ux-criancas.md",
+    "wiki/engenharia/arquitetura.md",
+    "wiki/decisoes/abordagem-didatica-dual-progressiva.md",
+    "wiki/fontes/web-bncc-2018-educacao-infantil.md",
     "wiki/fontes/web-bondi-2022-grafomotricidade.md",
+    "wiki/fontes/web-bretz-2025-tracado-pre-escolar.md",
     "wiki/fontes/pdf-leitura-escrita-interdisciplinar.md",
     "wiki/conceitos/grafomotricidade.md",
     "wiki/fontes/pdf-alfabetiza-ia-parte-1.md",
@@ -199,18 +204,6 @@
     "wiki/entidades/instrumento-ideia.md",
     "wiki/entidades/editora-fonema-grafema.md",
     "wiki/entidades/ciencia-para-educacao.md",
-    "wiki/entidades/aletra.md",
-    "wiki/entidades/maria-regina-maluf.md",
-    "wiki/entidades/leonor-scliar-cabral.md",
-    "wiki/entidades/ronei-guaresi.md",
-    "wiki/entidades/rosangela-gabriel.md",
-    "wiki/entidades/ana-paula-rigatti-scherer.md",
-    "wiki/entidades/vera-wannmacher-pereira.md",
-    "wiki/conceitos/reciclagem-neuronal.md",
-    "wiki/conceitos/velocidade-de-denominacao.md",
-    "wiki/conceitos/ciclo-fonologico.md",
-    "wiki/conceitos/autoeficacia.md",
-    "wiki/conceitos/amplitude-visuoatencional.md",
     "fontes/pdf/Alfabetiza-IA - Weslley Silva.pdf",
     "fontes/pdf/Livro - Ensino e Aprendizado da Leitura e da Escrita - Contribuições interdisciplinares.pdf",
     "fontes/codigo/alfabetizIA-code/src/pages/admin/AdminSettings.tsx",

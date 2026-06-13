@@ -100,3 +100,29 @@ Comandos úteis:
 - Tentativas que falharam para este tema: Sesame Workshop 2012 (PDF binário não-extraível via WebFetch), ResearchGate TIDRC framework (403). NN/g foi suficiente para destravar a ADR [[interface-infantil-toque-tipografia]].
 - [[index]] atualizado.
 - **Próximo passo**: tema 4 da Fase 0 — evidência empírica de apps de letter tracing.
+
+## [2026-06-13] ingest | web-chmiliar-2017-ipad-tracing-pre-escolar
+
+- Tema 4 da Fase 0 (evidência empírica de apps de letter tracing) coberto por [[web-chmiliar-2017-ipad-tracing-pre-escolar]] — Frontiers in Psychology, DOI 10.3389/fpsyg.2017.00660. Estudo de caso múltiplo com 8 crianças 3–5 anos durante 21 semanas, todas com melhorias substanciais em letter tracing usando iPad.
+- Achado-chave para o MVP: tracing em tablet (com dedo) produz ganhos comportamentais reais em pré-escolares. Citação interna do estudo a Patchan & Puranik (2016) atribui parte do efeito a haptic feedback do dedo sobre superfície.
+- Referência adicional coletada no search (não ingerida como página): Kim, Gilbert, Yu, Gale (2021), *Measures Matter: A Meta-Analysis of the Effects of Educational Apps on Preschool to Grade 3 Children's Literacy and Math Skills*, AERA Open, 10.1177/23328584211004183. Meta-análise de 36 estudos / 285 effect sizes com média ponderada **d=+0,31** em achievement geral. Fonte completa não acessível via WebFetch (paywall SAGE / ERIC PDF binário). Será citada como apoio na ADR de touch.
+- [[index]] atualizado.
+- **Próximo passo**: tema 5 da Fase 0 — BNCC Educação Infantil 4–6 anos (campo "Escuta, fala, pensamento e imaginação").
+
+## [2026-06-13] ingest | web-bncc-2018-educacao-infantil
+
+- Tema 5 da Fase 0 (BNCC Educação Infantil) coberto **parcialmente** por [[web-bncc-2018-educacao-infantil]] — status: stub. PDF oficial do MEC inacessível via WebFetch (403 + PDFs binários). Página construída a partir de Nova Escola e síntese cruzada de fontes secundárias.
+- Conteúdo confirmado: texto integral do objetivo EI03EF01 ("Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita espontânea), de fotos, desenhos e outras formas de expressão").
+- Lacunas marcadas explicitamente: textos integrais dos objetivos EI03EF02–EI03EF09, princípios gerais do campo, transição EI→EF. Página tem plano de fechamento via ingestão de PDF da BNCC caso o usuário forneça em `fontes/pdf/`.
+- Síntese suficiente para sustentar ADR [[abordagem-didatica-dual-progressiva]]: BNCC **não prevê alfabetização formal** na Educação Infantil; foco é brincadeira, oralidade, rimas/aliterações, escrita espontânea. Forte convergência cross-cultural com Bretz (EUA, OT) e Maluf (BR, psicologia educacional).
+- [[index]] atualizado.
+- **Próximo passo**: tema 6 da Fase 0 — ordem ideal de introdução de pares grafema-fonema em PT-BR.
+
+## [2026-06-13] ingest | tema 6 (fonema-grafema PT-BR) — cobertura parcial sem nova fonte
+
+- Tema 6 da Fase 0 (ordem de introdução de pares grafema-fonema em PT-BR) **NÃO** produziu nova página de fonte. PDFs acadêmicos (educapes.capes.gov.br) chegaram como binários não-extraíveis; portais práticos (Alfa e Beto, Saber Tecnologias) não tinham sequência didática estruturada.
+- **Conteúdo confirmado via search**: PT-BR é alfabético com relação biunívoca fonema-grafema; método fônico parte do mais simples ao mais complexo, começando por vogais; em conformidade com BNCC (sistema de escrita alfabética de natureza fonêmica) e PNA-2019.
+- **Citação útil** (João Batista Oliveira, Instituto Alfa e Beto, 2020): "o objetivo principal não é ensinar o 'som' das letras, mas sim ajudar os alunos a compreenderem o princípio alfabético: a ideia de que ao mudar uma letra, muda-se o som."
+- **Base já no wiki é suficiente para a ADR de progressão curricular**: [[principio-alfabetico]] + [[grafema]] (com Scliar-Cabral sobre transparência PT-BR) + [[consciencia-fonologica]] + [[pna-2019]] cobrem o terreno teórico.
+- **Lacuna registrada**: ingerir PNA-2019 (documento oficial do MEC) ou Manual da Consciência Fonêmica (J.B. Oliveira) como fonte primária quando o PDF estiver acessível em `fontes/pdf/`. Mapeado para futuro lint.
+- **Fase 0 do plano de evolução pedagógica do MVP CONCLUÍDA** com 6 fontes web ingeridas (5 plenas + 1 stub BNCC + 1 conceito novo). Próxima fase: **Fase 1 — criar ADRs prioritárias em `wiki/decisoes/`**.

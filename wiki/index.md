@@ -32,6 +32,8 @@ Catálogo navegável de todas as páginas do wiki. Atualizado pelo Claude a cada
 - [[web-kiefer-2015-handwriting-vs-typing-preescolar]] — Kiefer et al. (2015), Advances in Cognitive Psychology — RCT pen vs teclado em pré-escolares 4a10m–6a3m: handwriting vence escrita de palavras
 - [[web-vandermeer-2024-eeg-handwriting-tablet]] — Van der Weel & Van der Meer (2024), Frontiers in Psychology — EEG: handwriting (incluindo caneta digital em tablet) produz conectividade cerebral muito mais ampla que digitação
 - [[web-sherwin-nielsen-2019-ux-criancas]] — Sherwin & Nielsen (2019), NN/g — diretrizes de UX para crianças 3–12, com seção dedicada à faixa jovem 3–5
+- [[web-chmiliar-2017-ipad-tracing-pre-escolar]] — Chmiliar (2017), Frontiers in Psychology — 21 semanas com iPad em pré-escolares: ganhos substanciais em letter tracing
+- [[web-bncc-2018-educacao-infantil]] — BNCC (MEC, 2018) — Campo "Escuta, Fala, Pensamento e Imaginação" para Educação Infantil 4 a 5a11m (stub, com lacunas para fechar via PDF oficial)
 
 ---
 
