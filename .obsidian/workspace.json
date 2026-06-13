@@ -1,0 +1,232 @@
+{
+  "main": {
+    "id": "0595c518a27eff56",
+    "type": "split",
+    "children": [
+      {
+        "id": "6fa0bf89f2bad155",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2e781bd55cc127e0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/fontes/web-vandermeer-2024-eeg-handwriting-tablet.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "web-vandermeer-2024-eeg-handwriting-tablet"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "16dfe859e0dac0f0",
+    "type": "split",
+    "children": [
+      {
+        "id": "07e9a5831eedba83",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "852698b7661ff4b1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "c3eba8ea10ae353f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "154174e89ff26491",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c6eaf625d7923408",
+    "type": "split",
+    "children": [
+      {
+        "id": "df20799230401301",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "613e565d7e394cd3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "wiki/fontes/web-vandermeer-2024-eeg-handwriting-tablet.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para web-vandermeer-2024-eeg-handwriting-tablet"
+            }
+          },
+          {
+            "id": "6dfa80e60c42ad9c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "wiki/fontes/web-vandermeer-2024-eeg-handwriting-tablet.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para web-vandermeer-2024-eeg-handwriting-tablet"
+            }
+          },
+          {
+            "id": "1b22c21b7064a4e5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "7cb9f79c705a9f39",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "d4f3315611cc0a3b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "wiki/fontes/web-vandermeer-2024-eeg-handwriting-tablet.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de web-vandermeer-2024-eeg-handwriting-tablet"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "2e781bd55cc127e0",
+  "lastOpenFiles": [
+    "wiki/fontes/web-sherwin-nielsen-2019-ux-criancas.md",
+    "wiki/fontes/web-kiefer-2015-handwriting-vs-typing-preescolar.md",
+    "wiki/fontes/web-vandermeer-2024-eeg-handwriting-tablet.md",
+    "wiki/fontes/web-bretz-2025-tracado-pre-escolar.md",
+    "wiki/fontes/web-bondi-2022-grafomotricidade.md",
+    "wiki/fontes/pdf-leitura-escrita-interdisciplinar.md",
+    "wiki/conceitos/grafomotricidade.md",
+    "wiki/fontes/pdf-alfabetiza-ia-parte-1.md",
+    "wiki/conceitos/gosto-pela-leitura.md",
+    "wiki/index.md",
+    "wiki/conceitos/principio-alfabetico.md",
+    "wiki/entidades/instrumento-ideia.md",
+    "wiki/entidades/editora-fonema-grafema.md",
+    "wiki/entidades/ciencia-para-educacao.md",
+    "wiki/entidades/aletra.md",
+    "wiki/entidades/maria-regina-maluf.md",
+    "wiki/entidades/leonor-scliar-cabral.md",
+    "wiki/entidades/ronei-guaresi.md",
+    "wiki/entidades/rosangela-gabriel.md",
+    "wiki/entidades/ana-paula-rigatti-scherer.md",
+    "wiki/entidades/vera-wannmacher-pereira.md",
+    "wiki/conceitos/reciclagem-neuronal.md",
+    "wiki/conceitos/velocidade-de-denominacao.md",
+    "wiki/conceitos/ciclo-fonologico.md",
+    "wiki/conceitos/autoeficacia.md",
+    "wiki/conceitos/amplitude-visuoatencional.md",
+    "fontes/pdf/Alfabetiza-IA - Weslley Silva.pdf",
+    "fontes/pdf/Livro - Ensino e Aprendizado da Leitura e da Escrita - Contribuições interdisciplinares.pdf",
+    "fontes/codigo/alfabetizIA-code/src/pages/admin/AdminSettings.tsx",
+    "fontes/codigo/alfabetizIA-code/src/pages/admin/Teachers.tsx",
+    "fontes/codigo/alfabetizIA-code/src/pages/admin/Students.tsx",
+    "fontes/codigo/alfabetizIA-code/src/pages/admin/Classes.tsx",
+    "fontes/codigo/alfabetizIA-code/src/pages/admin/AdminLayout.tsx",
+    "fontes/codigo/alfabetizIA-code/src/pages/teacher/TeacherLayout.tsx",
+    "fontes/codigo/alfabetizIA-code/src/pages/teacher/StudentDetail.tsx",
+    "fontes/codigo/alfabetizIA-code/src/pages/teacher/Reports.tsx",
+    "fontes/codigo/alfabetizIA-code/src/assets/word-cat.png",
+    "fontes/codigo/alfabetizIA-code/src/assets/word-apple.png",
+    "fontes/codigo/alfabetizIA-code/src/assets/dino-talking-new.png",
+    "fontes/codigo/alfabetizIA-code/src/assets/dino-idle-new.png",
+    "fontes/codigo/alfabetizIA-code/src/assets/dino-happy-new.png",
+    "fontes/codigo/alfabetizIA-code/src/assets/dino-character.png",
+    "fontes/codigo/alfabetizIA-code/public/placeholder.svg"
+  ]
+}

@@ -1,0 +1,102 @@
+---
+tipo: meta
+titulo: Log do Wiki
+dominio: ambos
+status: rascunho
+criado: 2026-06-12
+atualizado: 2026-06-12
+fontes: []
+tags: [log, historico]
+aliases: [log, historico]
+---
+
+# Log
+
+Registro cronológico append-only. Cada entrada começa com prefixo grep-friendly:
+
+```
+## [YYYY-MM-DD] <tipo> | <título>
+```
+
+Tipos: `setup`, `ingest`, `query`, `decide`, `lint`, `schema`, `refactor`.
+
+Comandos úteis:
+- `grep "^## \[" wiki/log.md | tail -10` — últimas 10 ações
+- `grep "^## \[2026-06" wiki/log.md` — ações de junho/2026
+- `grep "decide |" wiki/log.md` — todas as decisões
+
+---
+
+## [2026-06-12] setup | estrutura inicial criada
+
+- Estrutura de pastas criada: `fontes/{pdf,artigos,notas-de-voz,codigo,assets}` e `wiki/{fontes,conceitos,entidades,pesquisa,engenharia/prompts,decisoes,sinteses,lint}`.
+- PDF Parte I movido para `fontes/pdf/Alfabetiza-IA - Weslley Silva.pdf`.
+- `CLAUDE.md` v1 instanciado na raiz (16 seções cobrindo identidade, posse, estilo, frontmatter, workflows Ingest/Query/Decide/Lint, princípio da rastreabilidade, restrições).
+- Páginas-âncora criadas como stub/rascunho: `[[sobre-o-projeto]]`, `[[problematica]]`, `[[index]]`, `[[log]]`.
+- Stubs de domínio criados: `pesquisa/{metodologia,revisao-literatura,cronograma}` e `engenharia/{arquitetura,mascote,integracao-elevenlabs}`.
+- **Próximo passo**: ingerir `fontes/pdf/Alfabetiza-IA - Weslley Silva.pdf` para preencher `[[problematica]]` e destravar operações Decide.
+
+## [2026-06-12] ingest | pdf-alfabetiza-ia-parte-1
+
+- Fonte criada: [[pdf-alfabetiza-ia-parte-1]] (fonte-semente; 2 páginas de conteúdo, projeto parcial do mestrado).
+- [[problematica]] preenchida (status: stub → maduro) com transcrição literal do PDF: problema central, hipótese, público-alvo e restrições, critérios de sucesso, fundamento pedagógico, objetivos (geral + 3 específicos) e não-objetivos. **Operações Decide destravadas** conforme CLAUDE §14.
+- Conceitos criados (6 stubs): [[consciencia-fonologica]], [[principio-alfabetico]], [[associacao-fonema-grafema-objeto]], [[aprendizagem-multissensorial]], [[ia-generativa]], [[sintese-de-voz-neural]].
+- Entidades criadas (4): [[weslley-silva]] (autor, maduro), [[utfpr]], [[ppgi-utfpr]], [[elevenlabs]].
+- Stubs existentes atualizados com links recíprocos para a fonte e conceitos: [[pesquisa/metodologia]] (stub → rascunho, tópicos preenchidos), [[pesquisa/revisao-literatura]] (entrada da fonte-semente), [[pesquisa/cronograma]] (item 1 marcado como feito), [[engenharia/arquitetura]], [[engenharia/mascote]], [[engenharia/integracao-elevenlabs]].
+- [[index]] atualizado (todas as novas páginas listadas).
+- Cruzamento com [[problematica]]: a fonte é a semente — alimenta a página, nenhuma contradição registrada.
+- Lacunas registradas para próximas ingestões: (1) PDF Parte I não cita referências bibliográficas para os construtos de ciência da leitura; (2) "crianças do convívio" sem quantificação ou caracterização; (3) instrumento de medida pré/pós-teste não descrito; (4) duração e número de sessões de intervenção não definidos; (5) critérios operacionais de "engajamento" e "retenção" não definidos.
+
+## [2026-06-13] ingest | pdf-leitura-escrita-interdisciplinar
+
+- Fonte criada: [[pdf-leitura-escrita-interdisciplinar]] (compêndio de ciência da leitura, 608 p., 22 capítulos, org. Pereira, Rigatti-Scherer, Gabriel, Guaresi; Ed. Fonema e Grafema, 2022; ISBN 978-65-00-43372-2; DOI 10.29327/560074).
+- **Escopo da ingestão** (acordado com o usuário): leitura profunda do Prefácio (R. Gabriel), Apresentação (Rigatti-Scherer & Pereira) e 9 capítulos-foco — Caps 1, 2, 5, 9, 11, 12, 15, 16, 18. Demais 13 capítulos cobertos via resumo da Apresentação (mapa de capítulos não-aprofundados na própria página-fonte).
+- **Conceitos criados (23 stubs)**: [[ciencia-da-leitura]], [[simple-view-of-reading]], [[corda-de-scarborough]], [[pna-2019]], [[compreensao-leitora]], [[reconhecimento-de-palavras]], [[fluencia-leitora]], [[decodificacao]], [[lexico-mental]], [[memoria-de-trabalho]], [[linguagem-oral]], [[letramento]], [[preditores-alfabetizacao]], [[habilidades-metalinguisticas]], [[motivacao-leitora]], [[autoestima-alfabetizacao]], [[gosto-pela-leitura]], [[leitura-compartilhada]], [[grafema]], [[amplitude-visuoatencional]], [[autoeficacia]], [[ciclo-fonologico]], [[velocidade-de-denominacao]], [[reciclagem-neuronal]].
+- **Entidades criadas (10)**: [[vera-wannmacher-pereira]], [[ana-paula-rigatti-scherer]], [[rosangela-gabriel]], [[ronei-guaresi]], [[leonor-scliar-cabral]], [[maria-regina-maluf]], [[aletra]], [[ciencia-para-educacao]], [[editora-fonema-grafema]], [[instrumento-ideia]] (status: rascunho — única página-âncora dos instrumentos de avaliação).
+- **Conceitos existentes atualizados (5)** — todos com bloco "Atualizado por [[pdf-leitura-escrita-interdisciplinar]] em 2026-06-13" no rodapé e status stub → rascunho:
+  - [[consciencia-fonologica]] — adicionados 4 níveis, papel como pilar PNA, citações de Wagner & Torgesen, Defior & Serrano, Hulme et al., Dehaene 2015, Marques & Naschold.
+  - [[principio-alfabetico]] — distinção operacional letra/grafema/fonema (Scliar-Cabral), três pilares (Cap 21), pilar PNA.
+  - [[associacao-fonema-grafema-objeto]] — situada na Simple View, tríade do léxico mental (Saussure/Perfetti & Stafura), instrumentos candidatos.
+  - [[aprendizagem-multissensorial]] — fundamentação canônica via Pinto (Cap 9, Girolami-Boulinier/Odisho/Emig); definição precisa visão+audição+cinestesia × atenção+percepção+memória+recuperação.
+  - [[sintese-de-voz-neural]] — fundamentação ampliada com Caps 1, 4, 6, 9, 16; critérios de qualidade refinados.
+- **Páginas de pesquisa atualizadas**:
+  - [[problematica]] — seção `## Tensões e refinamentos com [[pdf-leitura-escrita-interdisciplinar]]` adicionada (sem reescrita da base); 7 sub-seções cobrindo vocabulário teórico, operacionalização de engajamento, instrumento pré/pós, preditores, faixa etária 4–6, multissensorial e áreas não-cobertas pelo livro.
+  - [[pesquisa/revisao-literatura]] — reorganizada por tema (estrutura nova com 8 áreas temáticas); status stub → rascunho.
+  - [[pesquisa/metodologia]] — seção `## Instrumentos candidatos` adicionada (IDEIA, DEST-2, protocolo próprio); seção `## Operacionalização do "engajamento"` resolve lacuna; recomendações de desenho para n=1 com base nos Caps 2 e 16.
+- **[[index]]** reorganizado por subseções (marco teórico / componentes da leitura / componentes cognitivos / linguagem e letramento / preditores / cluster engajamento) e atualizado com todas as 38 páginas novas.
+- **Cruzamento com [[problematica]]**: a fonte **refina e expande** sem contradizer. Lacunas críticas da fonte-semente (referências teóricas, instrumento, operacionalização de engajamento, preditores) estão substancialmente fechadas.
+- **Lacunas registradas para próximas ingestões**:
+  - Obras primárias: Dehaene 2012/2020, Seidenberg 2013/2020, Morais 2014, Soares 2018, Ehri (várias), Adams 2006, PNA-2019 (documento original), RENABE 2021, Naschold 2016.
+  - Áreas não cobertas pelo livro: TTS em alfabetização infantil, mascotes/parasocial learning, IA generativa em educação. Kucirkova/Littleton/Cremin 2017 é candidata prioritária.
+  - Caps do livro não aprofundados: 3, 4, 6, 7, 8, 10, 13, 14, 17, 19, 20, 21, 22.
+- **Status do wiki após esta ingestão**: 2 fontes, 29 conceitos, 11 entidades, 3 páginas de pesquisa, 3 páginas de engenharia. Operações Decide continuam destravadas, agora com repertório teórico mais robusto para sustentar rastreabilidade pedagógica.
+
+## [2026-06-13] ingest | web-bondi-2022-grafomotricidade + web-bretz-2025-tracado-pre-escolar
+
+- Início da **Fase 0** do plano de evolução pedagógica do MVP (`/Users/startse/.claude/plans/preciso-analisar-todo-do-streamed-wreath.md`): pesquisa web para fechar lacunas antes de criar ADRs sobre touch/traçado.
+- Tema 1 (motricidade fina + traçado em 4–6 anos) coberto por **duas fontes complementares**:
+  - [[web-bondi-2022-grafomotricidade]] — peer-reviewed (Am. J. Human Biology, DOI 10.1002/ajhb.23758), 6–8 anos, fornece definições operacionais de motor fino vs grafomotricidade e endossa explicitamente tablet em contexto educacional.
+  - [[web-bretz-2025-tracado-pre-escolar]] — literatura cinza (Edutopia + Learning Without Tears), 3–5 anos, fornece sequência desenvolvimental (pré-K → kindergarten) e alerta contra traçado prematuro.
+- Conceito criado (1 stub): [[grafomotricidade]] — distinguindo motor fino, controle motor e grafomotricidade conforme Bondi et al.
+- Convergência teórica registrada: Bretz (2025) e [[maria-regina-maluf]] (Cap 5, livro 2022) **concordam** que traçado formal de letras é apropriado a partir do kindergarten (≥5 anos), com motor fino lúdico antes. Cross-cultural (BR/EUA) e cross-disciplinar (psicologia educacional / terapia ocupacional). **Sustenta diretamente** a futura ADR [[abordagem-didatica-dual-progressiva]].
+- [[index]] atualizado: 2 novas fontes na seção "Fontes ingeridas"; nova subseção "Motor e grafomotricidade" em Conceitos.
+- Lacunas remanescentes do tema 1: comparação experimental papel vs tablet (Bondi endossa tablet mas sem comparação direta), validação automática de traçado (sem fonte ainda).
+- **Próximo passo**: tema 2 da Fase 0 — escrita à mão vs digital em alfabetização inicial (Mangen, Velay, Longcamp).
+
+## [2026-06-13] ingest | web-kiefer-2015 + web-vandermeer-2024
+
+- Tema 2 da Fase 0 (escrita à mão vs digital em alfabetização) coberto por duas fontes peer-reviewed convergentes:
+  - [[web-kiefer-2015-handwriting-vs-typing-preescolar]] — Advances in Cognitive Psychology, DOI 10.5709/acp-0178-7. RCT com **pré-escolares alemães de 4a10m a 6a3m** (faixa-alvo direta do projeto). Handwriting venceu typing em escrita de palavras (d=0,76, p=0,048), com tendência em leitura. Sustenta acoplamento ação-percepção. **Não testou tablet.**
+  - [[web-vandermeer-2024-eeg-handwriting-tablet]] — Frontiers in Psychology, DOI 10.3389/fpsyg.2023.1219945. EEG 256 eletrodos. Handwriting (caneta digital em Microsoft Surface) produziu 32 clusters de conectividade theta/alpha vs zero no typing. **Afirma explicitamente equivalência entre caneta tradicional e caneta digital para aprendizado**. Recomenda exposição precoce a crianças.
+- **Síntese cross-fontes**: traçar com caneta digital (ou potencialmente dedo, com cautela) sobre tablet **preserva o componente grafomotor** que Kiefer mostrou ser benéfico em pré-escolares, e Van der Meer mostrou em adultos via EEG. Esta é a base neurocientífica + comportamental que sustenta o LetterTracer como peça central do MVP.
+- **Lacuna mapeada**: caneta digital × dedo no tablet não é comparado diretamente em nenhuma fonte ingerida até agora. Decisão de UX (suportar ambos, preferir caneta) será registrada em ADR com essa lacuna explícita.
+- [[index]] atualizado com as 2 novas fontes.
+- **Próximo passo**: tema 3 da Fase 0 — UX de touchscreen para crianças 4–6 anos (Hourcade, Read).
+
+## [2026-06-13] ingest | web-sherwin-nielsen-2019-ux-criancas
+
+- Tema 3 da Fase 0 (UX touchscreen para 4–6 anos) coberto por [[web-sherwin-nielsen-2019-ux-criancas]] — síntese baseada em testes longitudinais de UX da Nielsen Norman Group. Cobre faixa jovem (3–5) e intermediária (6–8) com diretrizes operacionais: tipografia mínima 14pt, gestos simples (tap dominante), metáforas do mundo real, feedback sensorial imediato, navegação redundante, segmentação etária estreita.
+- Limitações reconhecidas: literatura cinza, não trata traçado de letras especificamente, sizing em pixel-web (cruzar com Material Design 48dp / Apple HIG 44pt para tablet).
+- Tentativas que falharam para este tema: Sesame Workshop 2012 (PDF binário não-extraível via WebFetch), ResearchGate TIDRC framework (403). NN/g foi suficiente para destravar a ADR [[interface-infantil-toque-tipografia]].
+- [[index]] atualizado.
+- **Próximo passo**: tema 4 da Fase 0 — evidência empírica de apps de letter tracing.

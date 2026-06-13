@@ -1,0 +1,40 @@
+import { Recording } from '@/types';
+
+export const mockRecordings: Recording[] = [
+  {
+    id: 'rec1',
+    studentId: 'st1',
+    wordId: '1',
+    audioUrl: '/placeholder.mp3',
+    transcript: 'MAÇÃ',
+    accuracy: 95,
+    fluency: 88,
+    pronunciation: 92,
+    feedback: 'Excelente! Você pronunciou muito bem!',
+    timestamp: new Date('2025-10-15T10:05:00'),
+  },
+  {
+    id: 'rec2',
+    studentId: 'st1',
+    wordId: '2',
+    audioUrl: '/placeholder.mp3',
+    transcript: 'BANANA',
+    accuracy: 90,
+    fluency: 85,
+    pronunciation: 88,
+    feedback: 'Muito bom! Continue assim!',
+    timestamp: new Date('2025-10-15T10:08:00'),
+  },
+  {
+    id: 'rec3',
+    studentId: 'st2',
+    wordId: '1',
+    audioUrl: '/placeholder.mp3',
+    transcript: 'MAÇA',
+    accuracy: 70,
+    fluency: 65,
+    pronunciation: 68,
+    feedback: 'Quase lá! Vamos tentar de novo?',
+    timestamp: new Date('2025-10-17T09:05:00'),
+  },
+];
