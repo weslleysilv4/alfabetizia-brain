@@ -138,11 +138,46 @@ Catálogo navegável de todas as páginas do wiki. Atualizado pelo Claude a cada
 - [[engenharia/integracao-elevenlabs]] — uso de síntese de voz neural
 - `engenharia/prompts/` — prompts versionados (vazio)
 
+### Specs do refactor (Fase 2 do plano de evolução)
+
+24 specs atômicos em `wiki/engenharia/specs/`, agrupados por subfase. Cada spec tem ADR pai, dependências (DAG), critérios de aceitação testáveis, arquivos a criar/modificar, plano de verificação. Status atual: todos `pendente`. Execução em Fase 3.
+
+**2.1 Fundação touch** — [[spec-viewport-touch-action]] · [[spec-design-system-tokens]] · [[spec-use-touch-safe]]
+
+**2.2 LetterTracer** — [[spec-letter-tracer-base]] · [[spec-letter-tracer-validacao]] · [[spec-letter-tracer-feedback-visual]] · [[spec-corpus-svg-paths]]
+
+**2.3 Reorganização do fluxo** — [[spec-perfil-aluno-store]] · [[spec-seletor-modo]] · [[spec-rotas-app]]
+
+**2.4 Fluxo modo traçar** — [[spec-maquina-estados-tracar]] · [[spec-decomposicao-fonetica-visual]] · [[spec-letter-tracer-narration]]
+
+**2.5 Modo jogos de som** — [[spec-sound-games-mae]] · [[spec-rhyme-game]] · [[spec-initial-phoneme-game]] · [[spec-segmentation-game]]
+
+**2.6 Imagens e corpus** — [[spec-pipeline-geracao-imagens]] · [[spec-corpus-palavras-real]]
+
+**2.7 Telemetria** — [[spec-supabase-telemetria-schema]] · [[spec-telemetria-cliente]]
+
+**2.8 Polimento** — [[spec-acessibilidade]] · [[spec-onboarding-dino]] · [[spec-pwa-cache]]
+
+**Caminho crítico**: [[spec-design-system-tokens]] → [[spec-letter-tracer-base]] → [[spec-letter-tracer-validacao]] → [[spec-letter-tracer-feedback-visual]] → [[spec-letter-tracer-narration]] → [[spec-maquina-estados-tracar]] → [[spec-decomposicao-fonetica-visual]]
+
 ---
 
 ## Decisões
 
-_Nenhuma decisão registrada. `[[problematica]]` agora está preenchida e refinada com a base teórica do [[pdf-leitura-escrita-interdisciplinar]] — operações Decide estão destravadas conforme `[[CLAUDE]]` §14._
+### Pedagógicas (ordem causal)
+
+1. [[abordagem-didatica-dual-progressiva]] — **pivotal**: dois modos do app, jogos de som (4–5) e traçar letras (5–6); resolve a tensão Parte I × Maluf
+2. [[fluxo-apresentacao-palavra-modo-tracar]] — sequência didática em 9 etapas do modo traçar (imagem → som → fonemas → grafema → sílaba → palavra)
+3. [[fluxo-apresentacao-modo-jogos-de-som]] — 3 minijogos (Rimas, Som Inicial, Segmentação) para 4–5 sem grafema
+4. [[feedback-de-voz-incentivo]] — voz do Dino (ElevenLabs), padrões de fala por situação, proteção da autoestima
+5. [[progressao-curricular-fonemas-palavras]] — 4 blocos (vogais → oclusivas/nasais → líquidas/fricativas simples → contextuais); corpus ≤30 palavras no MVP
+
+### De engenharia (dependentes das pedagógicas)
+
+6. [[dispositivo-alvo-tablet-touch]] — tablet com touch primário, caneta digital opcional
+7. [[interface-infantil-toque-tipografia]] — hit ≥56dp, tipografia ≥28sp, contraste WCAG AAA, ≤5 elementos por tela
+8. [[interacao-tactil-tracado-pontilhado]] — SVG nativo + PointerEvent + validação por proximidade ao gabarito
+9. [[geracao-imagem-objeto-referente]] — pré-geradas via IA + curadoria humana (sem runtime)
 
 ---
 

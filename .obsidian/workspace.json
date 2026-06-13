@@ -11,10 +11,14 @@
             "id": "2e781bd55cc127e0",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Visualização em gráfico"
+              "type": "markdown",
+              "state": {
+                "file": "wiki/engenharia/specs/spec-pipeline-geracao-imagens.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "spec-pipeline-geracao-imagens"
             }
           }
         ]
@@ -90,6 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "wiki/engenharia/specs/spec-pipeline-geracao-imagens.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -99,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Links inversos"
+              "title": "Links inversos para spec-pipeline-geracao-imagens"
             }
           },
           {
@@ -108,11 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "wiki/engenharia/specs/spec-pipeline-geracao-imagens.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Links de saída"
+              "title": "Links de saída para spec-pipeline-geracao-imagens"
             }
           },
           {
@@ -150,12 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "wiki/engenharia/specs/spec-pipeline-geracao-imagens.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Sumário"
+              "title": "Sumário de spec-pipeline-geracao-imagens"
             }
           }
         ]
@@ -178,32 +185,33 @@
   },
   "active": "2e781bd55cc127e0",
   "lastOpenFiles": [
+    "wiki/engenharia/specs/spec-onboarding-dino.md",
+    "wiki/engenharia/specs/spec-pwa-cache.md",
+    "wiki/engenharia/specs/spec-viewport-touch-action.md",
+    "wiki/engenharia/specs/spec-acessibilidade.md",
+    "wiki/engenharia/specs/spec-telemetria-cliente.md",
+    "wiki/engenharia/specs/spec-supabase-telemetria-schema.md",
+    "wiki/engenharia/specs/spec-corpus-palavras-real.md",
+    "wiki/engenharia/specs/spec-pipeline-geracao-imagens.md",
+    "wiki/engenharia/specs/spec-segmentation-game.md",
+    "wiki/engenharia/specs/spec-use-touch-safe.md",
+    "wiki/engenharia/specs/spec-sound-games-mae.md",
+    "wiki/engenharia/specs/spec-seletor-modo.md",
+    "wiki/engenharia/specs/spec-rotas-app.md",
+    "wiki/engenharia/specs/spec-rhyme-game.md",
+    "wiki/engenharia/specs/spec-perfil-aluno-store.md",
+    "wiki/engenharia/specs/spec-maquina-estados-tracar.md",
+    "wiki/engenharia/specs/spec-initial-phoneme-game.md",
+    "wiki/engenharia/specs/spec-letter-tracer-validacao.md",
+    "wiki/engenharia/specs/spec-letter-tracer-narration.md",
+    "wiki/engenharia/specs/spec-letter-tracer-feedback-visual.md",
+    "wiki/engenharia/specs/spec-letter-tracer-base.md",
+    "wiki/engenharia/specs/spec-design-system-tokens.md",
+    "wiki/engenharia/specs/spec-decomposicao-fonetica-visual.md",
+    "wiki/engenharia/specs/spec-corpus-svg-paths.md",
     "wiki/decisoes/progressao-curricular-fonemas-palavras.md",
-    "wiki/decisoes/feedback-de-voz-incentivo.md",
-    "wiki/decisoes/fluxo-apresentacao-modo-jogos-de-som.md",
-    "wiki/decisoes/fluxo-apresentacao-palavra-modo-tracar.md",
-    "wiki/decisoes/interacao-tactil-tracado-pontilhado.md",
-    "wiki/decisoes/interface-infantil-toque-tipografia.md",
-    "wiki/decisoes/dispositivo-alvo-tablet-touch.md",
-    "wiki/problematica.md",
-    "wiki/fontes/web-chmiliar-2017-ipad-tracing-pre-escolar.md",
-    "wiki/fontes/web-kiefer-2015-handwriting-vs-typing-preescolar.md",
-    "wiki/fontes/web-vandermeer-2024-eeg-handwriting-tablet.md",
-    "wiki/fontes/web-sherwin-nielsen-2019-ux-criancas.md",
-    "wiki/engenharia/arquitetura.md",
-    "wiki/decisoes/abordagem-didatica-dual-progressiva.md",
-    "wiki/fontes/web-bncc-2018-educacao-infantil.md",
-    "wiki/fontes/web-bondi-2022-grafomotricidade.md",
-    "wiki/fontes/web-bretz-2025-tracado-pre-escolar.md",
-    "wiki/fontes/pdf-leitura-escrita-interdisciplinar.md",
-    "wiki/conceitos/grafomotricidade.md",
-    "wiki/fontes/pdf-alfabetiza-ia-parte-1.md",
-    "wiki/conceitos/gosto-pela-leitura.md",
-    "wiki/index.md",
-    "wiki/conceitos/principio-alfabetico.md",
-    "wiki/entidades/instrumento-ideia.md",
-    "wiki/entidades/editora-fonema-grafema.md",
-    "wiki/entidades/ciencia-para-educacao.md",
+    "wiki/engenharia/specs",
+    "wiki/log.md",
     "fontes/pdf/Alfabetiza-IA - Weslley Silva.pdf",
     "fontes/pdf/Livro - Ensino e Aprendizado da Leitura e da Escrita - Contribuições interdisciplinares.pdf",
     "fontes/codigo/alfabetizIA-code/src/pages/admin/AdminSettings.tsx",
@@ -213,7 +221,6 @@
     "fontes/codigo/alfabetizIA-code/src/pages/admin/AdminLayout.tsx",
     "fontes/codigo/alfabetizIA-code/src/pages/teacher/TeacherLayout.tsx",
     "fontes/codigo/alfabetizIA-code/src/pages/teacher/StudentDetail.tsx",
-    "fontes/codigo/alfabetizIA-code/src/pages/teacher/Reports.tsx",
     "fontes/codigo/alfabetizIA-code/src/assets/word-cat.png",
     "fontes/codigo/alfabetizIA-code/src/assets/word-apple.png",
     "fontes/codigo/alfabetizIA-code/src/assets/dino-talking-new.png",

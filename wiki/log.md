@@ -126,3 +126,37 @@ Comandos úteis:
 - **Base já no wiki é suficiente para a ADR de progressão curricular**: [[principio-alfabetico]] + [[grafema]] (com Scliar-Cabral sobre transparência PT-BR) + [[consciencia-fonologica]] + [[pna-2019]] cobrem o terreno teórico.
 - **Lacuna registrada**: ingerir PNA-2019 (documento oficial do MEC) ou Manual da Consciência Fonêmica (J.B. Oliveira) como fonte primária quando o PDF estiver acessível em `fontes/pdf/`. Mapeado para futuro lint.
 - **Fase 0 do plano de evolução pedagógica do MVP CONCLUÍDA** com 6 fontes web ingeridas (5 plenas + 1 stub BNCC + 1 conceito novo). Próxima fase: **Fase 1 — criar ADRs prioritárias em `wiki/decisoes/`**.
+
+## [2026-06-13] decide | 9 ADRs primárias do plano de evolução do MVP
+
+- **Fase 1 do plano CONCLUÍDA**: 9 ADRs criadas em `wiki/decisoes/`, todas com frontmatter completo (`tipo: decisao`, `derivado_de:` obrigatório listando wikilinks que justificam) e seções **Contexto**, **Opções consideradas**, **Decisão**, **Rastreabilidade pedagógica**, **Consequências**, **Revisão futura** conforme `[[CLAUDE]]` §11.
+- **ADR pivotal**: [[abordagem-didatica-dual-progressiva]] — resolve a tensão Parte I × Maluf via dois modos do app (jogos de som 4–5, traçar letras 5–6), com triangulação cross-cultural ([[web-bretz-2025-tracado-pre-escolar|Bretz]], [[web-bncc-2018-educacao-infantil|BNCC]], [[maria-regina-maluf|Maluf]]) + base empírica ([[web-kiefer-2015-handwriting-vs-typing-preescolar|Kiefer]], [[web-vandermeer-2024-eeg-handwriting-tablet|Van der Meer]], [[web-chmiliar-2017-ipad-tracing-pre-escolar|Chmiliar]]).
+- **ADRs pedagógicas (5)**: pivotal + [[fluxo-apresentacao-palavra-modo-tracar]] + [[fluxo-apresentacao-modo-jogos-de-som]] + [[feedback-de-voz-incentivo]] + [[progressao-curricular-fonemas-palavras]].
+- **ADRs de engenharia (4)**: [[dispositivo-alvo-tablet-touch]] + [[interface-infantil-toque-tipografia]] + [[interacao-tactil-tracado-pontilhado]] + [[geracao-imagem-objeto-referente]].
+- **[[index]]** atualizado: nova subseção "Decisões / Pedagógicas (ordem causal)" e "De engenharia (dependentes das pedagógicas)".
+- **ADRs secundárias adiadas** (decisões já dadas pela Parte I, registro formal sem reabertura): `stack-frontend-react-vite.md`, `provedor-tts-elevenlabs.md`, `provedor-backend-supabase.md`. Não bloqueiam Fase 2.
+- **Sub-ADRs futuras identificadas** (lacunas explícitas registradas nas próprias ADRs):
+  - `criterio-prontidao-modo-tracar.md` — como decidir transição entre modos
+  - `personagem-mascote-dinossauro.md` — design do Dino (estados, expressões, momentos de intervenção)
+  - `provedor-geracao-imagem.md` — DALL-E vs Imagen vs SDXL para o pipeline de pré-geração
+- **Próximo passo**: Fase 2 — refactor do código MVP. Subfases 2.1 (Fundação touch) e 2.2 (LetterTracer) são os marcos de maior impacto e independência. Aguardar aprovação do usuário antes de iniciar.
+
+## [2026-06-13] spec | 24 specs criadas para Fase 2 do refactor
+
+- **Reescopo da Fase 2**: usuário pediu criar **Specs das tasks** antes de iniciar refactor. Refactor em si vira Fase 3 (sessão seguinte).
+- **Fase 2 CONCLUÍDA**: 24 specs atômicos em `wiki/engenharia/specs/`, granularidade ~1 PR por spec, com frontmatter completo (`tipo: spec`, `adr_pai:` obrigatório, `depends_on:` para DAG, `estimativa:` S/M/L, `status: pendente`).
+- **Cada spec contém**: contexto + ADR pai, objetivo, escopo (in/out), critérios de aceitação testáveis, arquivos novos/modificados com paths, dependências precedentes, plano de verificação detalhado (comandos npm, MCP browser, testes manuais), rastreabilidade pedagógica explícita, riscos.
+- **Distribuição por subfase**:
+  - 2.1 Fundação touch (3): [[spec-viewport-touch-action]], [[spec-design-system-tokens]], [[spec-use-touch-safe]]
+  - 2.2 LetterTracer (4): [[spec-letter-tracer-base]], [[spec-letter-tracer-validacao]], [[spec-letter-tracer-feedback-visual]], [[spec-corpus-svg-paths]]
+  - 2.3 Reorganização (3): [[spec-perfil-aluno-store]], [[spec-seletor-modo]], [[spec-rotas-app]]
+  - 2.4 Fluxo traçar (3): [[spec-maquina-estados-tracar]], [[spec-decomposicao-fonetica-visual]], [[spec-letter-tracer-narration]]
+  - 2.5 Jogos de som (4): [[spec-sound-games-mae]], [[spec-rhyme-game]], [[spec-initial-phoneme-game]], [[spec-segmentation-game]]
+  - 2.6 Imagens (2): [[spec-pipeline-geracao-imagens]], [[spec-corpus-palavras-real]]
+  - 2.7 Telemetria (2): [[spec-supabase-telemetria-schema]], [[spec-telemetria-cliente]]
+  - 2.8 Polimento (3): [[spec-acessibilidade]], [[spec-onboarding-dino]], [[spec-pwa-cache]]
+- **Distribuição por estimativa**: S=8 · M=12 · L=4.
+- **Caminho crítico** (7 specs em série): design-tokens → letter-tracer-base → letter-tracer-validacao → letter-tracer-feedback-visual → letter-tracer-narration → maquina-estados-tracar → decomposicao-fonetica-visual.
+- **17 specs paralelizáveis** em tracks independentes, podendo iniciar simultaneamente.
+- [[index]] atualizado: nova seção "Specs do refactor" sob Engenharia, com lista por subfase e caminho crítico destacado.
+- **Próximo passo**: Fase 3 — executar refactor. Início sugerido em paralelo: SPEC-01, SPEC-02, SPEC-03, SPEC-08, SPEC-18, SPEC-20 (todos independentes ou de dependência mínima).
