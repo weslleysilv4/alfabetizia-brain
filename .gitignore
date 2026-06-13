@@ -1,0 +1,15 @@
+# Obsidian — personalizações locais e voláteis (per-user, não compartilhar)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/cache
+.obsidian/community-plugins.json.bak
+
+# Lixeira do Obsidian
+.trash/
+
+# macOS
+.DS_Store
+
+# Tool results temporários do Claude Code (PDFs binários cacheados durante WebFetch)
+.claude/projects/*/tool-results/
