@@ -1,5 +1,5 @@
 ---
-tipo: meta
+tipo: documento
 titulo: Revisão de Literatura
 dominio: pesquisa
 status: rascunho

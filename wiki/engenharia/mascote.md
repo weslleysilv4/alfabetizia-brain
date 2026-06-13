@@ -1,5 +1,5 @@
 ---
-tipo: meta
+tipo: documento
 titulo: Mascote — Dinossauro Animado
 dominio: engenharia
 status: stub
@@ -20,7 +20,7 @@ Personagem narrador previsto em [[pdf-alfabetiza-ia-parte-1]] (p. 1): "um dinoss
 
 Operacionaliza o componente **"narrativa lúdica conduzida por um personagem"** da hipótese de trabalho ([[problematica]]). Concretamente:
 
-- Narra os fonemas com voz consistente via [[engenharia/integracao-elevenlabs]] ([[sintese-de-voz-neural]]).
+- Narra os fonemas com voz consistente via [[integracao-elevenlabs]] ([[sintese-de-voz-neural]]).
 - Reforça emocionalmente a [[associacao-fonema-grafema-objeto]].
 - Sustenta o engajamento da criança ao longo das sessões, sobretudo na faixa 4–6 anos.
 
@@ -34,7 +34,7 @@ _Pendente. Estados a definir: idle, fala, comemoração de acerto, encorajamento
 
 ## Voz
 
-_Pendente. Conectar com [[engenharia/integracao-elevenlabs]] quando a escolha de voz for decidida._
+_Pendente. Conectar com [[integracao-elevenlabs]] quando a escolha de voz for decidida._
 
 ## Decisões abertas
 

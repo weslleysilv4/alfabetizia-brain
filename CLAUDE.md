@@ -79,16 +79,22 @@ aliases: [consciência fonêmica]
 | `conceito` | Ideia atômica do domínio | `wiki/conceitos/` | Mencionado em ≥1 fonte e vale página própria |
 | `entidade` | Pessoa, ferramenta, instituição nomeada | `wiki/entidades/` | Mencionado em ≥1 fonte |
 | `decisao` | Escolha não-óbvia (arquitetural, metodológica, pedagógica) | `wiki/decisoes/` | Operação Decide |
+| `spec` | Especificação de task de engenharia (refactor, feature) com critérios de aceitação testáveis e dependências | `wiki/engenharia/specs/` | Operação Plan/Spec antes de execução |
+| `documento` | Tracker vivo de pesquisa ou engenharia (não-decisão, não-conceito): cronograma, metodologia, arquitetura, integração técnica | `wiki/pesquisa/`, `wiki/engenharia/` | Setup inicial ou pedido explícito |
 | `sintese` | Saída de Query que vale arquivar | `wiki/sinteses/` | Resposta valiosa após operação Query |
 | `meta` | Index, log, lint, sobre-o-projeto, problematica | raiz de `wiki/` | Apenas no setup ou pedido explícito |
 
 Páginas-âncora especiais (todas `tipo: meta`): `index.md`, `log.md`, `sobre-o-projeto.md`, `problematica.md`.
+
+Specs (`tipo: spec`) têm frontmatter adicional obrigatório: `id` (SPEC-XX, único), `adr_pai:` (≥1 wikilink para ADR), `depends_on:` (lista, mesmo que vazia), `estimativa:` (S | M | L | XL), `status:` (pendente | em-andamento | concluida | bloqueada). Seções obrigatórias: `## Critérios de aceitação` (checklist testável), `## Plano de verificação`, `## Rastreabilidade pedagógica`.
 
 ---
 
 ## 7. Wikilinks e Cross-References
 
 - Use **sempre** `[[wikilinks]]`, nunca links markdown para arquivos do vault.
+- **Use basename, não path**: prefira `[[mascote]]` a `[[engenharia/mascote]]`. Slugs do wiki são únicos no vault, então basename basta e é mais portável.
+- Quando o nome de exibição diferir do slug, use o display form: `[[giasson|Giasson]]`, `[[spec-letter-tracer-base|SPEC-04]]`. Não dependa exclusivamente de aliases do frontmatter para links cruzados — eles resolvem no Obsidian mas não em viewers genéricos.
 - Primeira menção a um conceito/entidade em uma página: linkar. Repetições no mesmo arquivo: opcional.
 - Ao criar/editar uma página, verifique se as 3–5 páginas mais relacionadas têm link recíproco. Adicione se faltar.
 - Citação de trecho de fonte: `(ver [[pdf-alfabetiza-ia-parte-1]], p. 12)`.

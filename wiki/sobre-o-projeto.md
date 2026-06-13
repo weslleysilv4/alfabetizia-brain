@@ -32,11 +32,11 @@ O wiki cobre dois domínios integrados:
 
 ### Pesquisa acadêmica
 
-Literatura sobre ciência da leitura, consciência fonológica e princípio alfabético; metodologia (`[[pesquisa/metodologia]]`); revisão de literatura (`[[pesquisa/revisao-literatura]]`); cronograma (`[[pesquisa/cronograma]]`); redação da dissertação.
+Literatura sobre ciência da leitura, consciência fonológica e princípio alfabético; metodologia (`[[metodologia]]`); revisão de literatura (`[[revisao-literatura]]`); cronograma (`[[cronograma]]`); redação da dissertação.
 
 ### Engenharia do MVP
 
-Arquitetura do app React (`[[engenharia/arquitetura]]`); design do mascote dinossauro (`[[engenharia/mascote]]`); integração com ElevenLabs (`[[engenharia/integracao-elevenlabs]]`); prompts versionados; decisões técnicas em `wiki/decisoes/`.
+Arquitetura do app React (`[[arquitetura]]`); design do mascote dinossauro (`[[mascote]]`); integração com ElevenLabs (`[[integracao-elevenlabs]]`); prompts versionados; decisões técnicas em `wiki/decisoes/`.
 
 ## Estado atual
 

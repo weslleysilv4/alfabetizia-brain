@@ -1,5 +1,5 @@
 ---
-tipo: meta
+tipo: documento
 titulo: Metodologia
 dominio: pesquisa
 status: rascunho
@@ -93,7 +93,7 @@ Decisão pendente: qual desses três (ou combinação) será usado.
 
 ## Lacunas a fechar antes da Parte II
 
-- Escolher entre IDEIA, DEST-2 ou protocolo próprio (decisão em [[decisoes/]]).
+- Escolher entre IDEIA, DEST-2 ou protocolo próprio (decisão em ADR futura — ver [[index]] § Decisões).
 - Definir duração e frequência das sessões de intervenção.
 - Quantificar e caracterizar a amostra "do convívio".
 - Escolher instrumento de engajamento entre os três construtos do cluster afetivo.

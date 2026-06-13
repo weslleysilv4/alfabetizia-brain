@@ -19,7 +19,7 @@ aliases: [SPEC-05]
 
 ## Contexto
 
-[[SPEC-04]] entrega captura bruta do stroke. Esta spec adiciona o **algoritmo de validação**: dado o stroke da criança e o path do gabarito, computar uma acurácia normalizada em [0, 1] e expor o resultado.
+[[spec-letter-tracer-base|SPEC-04]] entrega captura bruta do stroke. Esta spec adiciona o **algoritmo de validação**: dado o stroke da criança e o path do gabarito, computar uma acurácia normalizada em [0, 1] e expor o resultado.
 
 A [[interacao-tactil-tracado-pontilhado]] define a abordagem: amostragem do path do gabarito em N pontos, distância euclidiana mínima do usuário a cada ponto, acurácia = 1 - média/tolerância. Tolerância configurável por `pointerType` (caneta mais estrita, dedo mais permissiva).
 

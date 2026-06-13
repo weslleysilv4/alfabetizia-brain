@@ -16,7 +16,7 @@ Geração de fala a partir de texto (*text-to-speech*, **TTS**) usando redes neu
 
 ## Papel no MVP
 
-É o canal auditivo da [[aprendizagem-multissensorial]]: o mascote ([[engenharia/mascote]]) fala fonemas, palavras e instruções com pronúncia consistente, sustentando a [[consciencia-fonologica]] e a [[associacao-fonema-grafema-objeto]]. A implementação está prevista via [[elevenlabs]] ([[engenharia/integracao-elevenlabs]]).
+É o canal auditivo da [[aprendizagem-multissensorial]]: o mascote ([[mascote]]) fala fonemas, palavras e instruções com pronúncia consistente, sustentando a [[consciencia-fonologica]] e a [[associacao-fonema-grafema-objeto]]. A implementação está prevista via [[elevenlabs]] ([[integracao-elevenlabs]]).
 
 ## Fundamentação ampliada (Caps 1, 4, 6, 9, 16)
 
@@ -35,7 +35,7 @@ O [[pdf-leitura-escrita-interdisciplinar]] reforça três pontos sobre o porquê
 
 ## Lacunas
 
-- Critérios objetivos de qualidade fonética (BLEU para TTS? MOS? avaliação por especialistas fonoaudiólogos?) ainda não definidos. Decisão pendente em [[engenharia/integracao-elevenlabs]].
+- Critérios objetivos de qualidade fonética (BLEU para TTS? MOS? avaliação por especialistas fonoaudiólogos?) ainda não definidos. Decisão pendente em [[integracao-elevenlabs]].
 - Não há benchmark empírico publicado comparando TTS comerciais (ElevenLabs, OpenAI, Google) para PT-BR infantil.
 
 > Termo: *text-to-speech* (TTS, síntese de voz).

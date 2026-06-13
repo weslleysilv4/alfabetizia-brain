@@ -19,7 +19,7 @@ aliases: [SPEC-03]
 
 ## Contexto
 
-A [[interacao-tactil-tracado-pontilhado]] determinou que o componente de traçado precisa prevenir scroll/pan/zoom acidentais enquanto a criança traça. [[SPEC-01]] configura `touch-action: manipulation` global, mas o SVG do tracer precisa especificamente `touch-action: none` para capturar todos os gestos, e o documento ao redor precisa ignorar gestos durante o traço ativo.
+A [[interacao-tactil-tracado-pontilhado]] determinou que o componente de traçado precisa prevenir scroll/pan/zoom acidentais enquanto a criança traça. [[spec-viewport-touch-action|SPEC-01]] configura `touch-action: manipulation` global, mas o SVG do tracer precisa especificamente `touch-action: none` para capturar todos os gestos, e o documento ao redor precisa ignorar gestos durante o traço ativo.
 
 ## Objetivo
 

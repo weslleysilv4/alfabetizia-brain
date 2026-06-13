@@ -34,4 +34,4 @@ Autora do Cap 1 do [[pdf-leitura-escrita-interdisciplinar]] — capítulo inaugu
 
 ## Relevância para o projeto
 
-Cap 1 oferece referência teórica direta para a abordagem multissensorial do Alfabetiza-IA. A tríade visual + motor + auditivo da SSA é análoga à tríade do MVP: grafema em tela + animação do [[engenharia/mascote]] + [[sintese-de-voz-neural]].
+Cap 1 oferece referência teórica direta para a abordagem multissensorial do Alfabetiza-IA. A tríade visual + motor + auditivo da SSA é análoga à tríade do MVP: grafema em tela + animação do [[mascote]] + [[sintese-de-voz-neural]].

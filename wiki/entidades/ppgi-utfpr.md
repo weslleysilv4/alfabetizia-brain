@@ -19,4 +19,4 @@ Programa de pós-graduação em Informática da [[utfpr]] no qual [[weslley-silv
 - **Parte I**: projeto parcial — entregue ([[pdf-alfabetiza-ia-parte-1]]).
 - **Parte II**: projeto completo — pendente (implementação do MVP, avaliação empírica, análise).
 
-Ver [[pesquisa/cronograma]].
+Ver [[cronograma]].

@@ -28,7 +28,7 @@ Família de tecnologias de IA capaz de **produzir conteúdo novo** (texto, áudi
 
 - **Síntese de voz neural** → [[sintese-de-voz-neural]] via [[elevenlabs]].
 - **Geração de imagens** → ferramenta a decidir (registrar decisão em `wiki/decisoes/`).
-- **Modelos de linguagem** → não declarados explicitamente como módulo do MVP no PDF Parte I; usos potenciais (prompts internos, roteiros do mascote) ficam abertos para [[engenharia/arquitetura]].
+- **Modelos de linguagem** → não declarados explicitamente como módulo do MVP no PDF Parte I; usos potenciais (prompts internos, roteiros do mascote) ficam abertos para [[arquitetura]].
 
 ## Conceitos relacionados
 

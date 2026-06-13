@@ -19,7 +19,7 @@ aliases: [SPEC-09]
 
 ## Contexto
 
-A [[abordagem-didatica-dual-progressiva]] precisa de um ponto de **entrada visível** onde a criança (ou responsável/professor) escolhe o modo da sessão. [[SPEC-08]] entrega a lógica; esta spec entrega a UI.
+A [[abordagem-didatica-dual-progressiva]] precisa de um ponto de **entrada visível** onde a criança (ou responsável/professor) escolhe o modo da sessão. [[spec-perfil-aluno-store|SPEC-08]] entrega a lógica; esta spec entrega a UI.
 
 A interface respeita os tokens de [[interface-infantil-toque-tipografia]] e os princípios de [[motivacao-leitora]] (visual atraente, Dino como guia).
 

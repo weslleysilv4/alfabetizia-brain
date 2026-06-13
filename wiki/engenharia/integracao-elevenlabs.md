@@ -1,5 +1,5 @@
 ---
-tipo: meta
+tipo: documento
 titulo: Integração com ElevenLabs (TTS)
 dominio: engenharia
 status: stub
@@ -18,7 +18,7 @@ Fornecedor declarado em [[pdf-alfabetiza-ia-parte-1]] (p. 1): [[elevenlabs]]. Co
 
 ## Propósito
 
-[[Sintese-de-voz-neural]] para o mascote ([[engenharia/mascote]]) narrar fonemas, palavras e instruções, com qualidade fonética adequada para apoiar [[consciencia-fonologica]] e [[associacao-fonema-grafema-objeto]] em crianças de 4–6 anos.
+[[sintese-de-voz-neural|Síntese de voz neural]] para o mascote ([[mascote]]) narrar fonemas, palavras e instruções, com qualidade fonética adequada para apoiar [[consciencia-fonologica]] e [[associacao-fonema-grafema-objeto]] em crianças de 4–6 anos.
 
 ## Decisões pendentes
 
@@ -35,8 +35,8 @@ _A versionar em `wiki/engenharia/prompts/` quando forem definidos._
 
 ## Dependências
 
-- [[engenharia/arquitetura]]
-- [[engenharia/mascote]]
+- [[arquitetura]]
+- [[mascote]]
 - [[problematica]] — critérios pedagógicos de qualidade fonética.
 - [[elevenlabs]] — entidade fornecedora.
 - [[sintese-de-voz-neural]] — conceito subjacente.

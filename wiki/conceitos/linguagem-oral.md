@@ -45,7 +45,7 @@ A transição entre proximidade e distância é fortemente ligada à origem soci
 
 ## Relevância para o projeto
 
-A qualidade fonética da [[sintese-de-voz-neural]] do MVP é a operacionalização direta dessa base oral — expõe a criança a fonemas com pronúncia consistente, modelando a relação som↔letra. Ver [[consciencia-fonologica]] e [[engenharia/integracao-elevenlabs]].
+A qualidade fonética da [[sintese-de-voz-neural]] do MVP é a operacionalização direta dessa base oral — expõe a criança a fonemas com pronúncia consistente, modelando a relação som↔letra. Ver [[consciencia-fonologica]] e [[integracao-elevenlabs]].
 
 ## Lacunas
 

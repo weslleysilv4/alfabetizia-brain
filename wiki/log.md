@@ -160,3 +160,69 @@ Comandos úteis:
 - **17 specs paralelizáveis** em tracks independentes, podendo iniciar simultaneamente.
 - [[index]] atualizado: nova seção "Specs do refactor" sob Engenharia, com lista por subfase e caminho crítico destacado.
 - **Próximo passo**: Fase 3 — executar refactor. Início sugerido em paralelo: SPEC-01, SPEC-02, SPEC-03, SPEC-08, SPEC-18, SPEC-20 (todos independentes ou de dependência mínima).
+
+## [2026-06-13] lint | 11 achados (8 P0/P1 corrigíveis + 3 estruturais)
+
+- Primeiro lint do vault após Fases 0–2 do plano de evolução. Relatório completo em [[lint/2026-06-13]].
+- **Saúde dos invariantes duros: ✅** 9/9 ADRs com `derivado_de` + rastreabilidade; 24/24 specs com `adr_pai` + critérios. §14 (rastreabilidade) respeitado em toda a cadeia.
+- **8 wikilinks quebrados** identificados (todos corrigíveis em <30 min):
+  - P0 mecânicos: `[[Sintese-de-voz-neural]]` (typo), `[[bondi-2022]]` (sem prefixo `web-`), `[[bretz-2025-tracado-pre-escolar]]` em 2 lugares (sem `web-`), `[[decisoes/]]` (referência a pasta).
+  - P1 conceitos/entidades faltando: `[[Giasson]]`, `[[autoconceito-leitor]]`, `[[educacao-infantil]]`.
+- **Conceito faltante crítico**: `engajamento` mencionado em 4 fontes (incluindo [[pdf-alfabetiza-ia-parte-1]] e [[pdf-leitura-escrita-interdisciplinar]]) — é variável central da hipótese, mas sem página própria.
+- **Falsos positivos de órfãos** (6 páginas em `pesquisa/*` e `engenharia/*`): revela **inconsistência de convenção** path-form vs basename em wikilinks. Recomendação: padronizar para basename.
+- **Schema gap**: `tipo: meta` usado para trackers/documentos (pesquisa, engenharia), além das páginas-âncora previstas em §6. Avaliar adicionar tipo `documento` ao schema.
+- **Schema gap menor**: `tipo: spec` introduzido na sessão de hoje e usado em 24 páginas, mas não consta em §6 do schema.
+- **Aliases SPEC-XX não-portáveis** (9 ocorrências): `[[SPEC-04]]` funciona no Obsidian mas não em viewers genéricos. Recomendado: `[[spec-letter-tracer-base|SPEC-04]]`.
+- **Próximas fontes prioritárias mapeadas**: PNA-2019 oficial, Manual da Consciência Fonêmica (Alfa e Beto), Patchan & Puranik 2016 (haptic feedback iPad), Mangen/Velay/Longcamp.
+- **Próximo passo do lint**: aguardar decisão do usuário sobre corrigir P0/P1 imediatamente (≤30min) ou consolidar com a Fase 3 do plano de evolução.
+
+## [2026-06-13] refactor | correção dos P0/P1 do lint
+
+- Usuário aprovou correção. **Todos os P0 + P1 do lint de hoje foram aplicados.**
+- **4 páginas novas criadas**:
+  - [[engajamento]] (conceito, status: rascunho) — variável central da hipótese, com 3 camadas operacionais (comportamental, afetivo, cognitivo) e proxies para pré/pós-teste; fontes: [[pdf-alfabetiza-ia-parte-1]], [[pdf-leitura-escrita-interdisciplinar]], [[web-chmiliar-2017-ipad-tracing-pre-escolar]], [[web-sherwin-nielsen-2019-ux-criancas]].
+  - [[autoconceito-leitor]] (conceito, status: stub) — identidade leitora específica, distinta de [[autoestima-alfabetizacao]]; Cap 15 (Andersen).
+  - [[giasson]] (entidade, status: stub) — Jocelyne Giasson, modelo de leitura 1993 (texto × contexto × leitor); fonte primária a ingerir.
+  - [[educacao-infantil]] (conceito, status: stub) — primeira etapa da Educação Básica brasileira; 5 campos de experiência da BNCC; faixa-alvo do MVP.
+- **5 wikilinks quebrados corrigidos**:
+  - `engenharia/integracao-elevenlabs.md`: `[[Sintese-de-voz-neural]]` → `[[sintese-de-voz-neural|Síntese de voz neural]]`
+  - `conceitos/grafomotricidade.md`: `[[bondi-2022|Bondi et al. (2022)]]` → `[[web-bondi-2022-grafomotricidade|Bondi et al. (2022)]]`
+  - `conceitos/grafomotricidade.md`: 2× `[[bretz-2025-tracado-pre-escolar|Bretz (2025)]]` → `[[web-bretz-2025-tracado-pre-escolar|Bretz (2025)]]`
+  - `fontes/web-bondi-2022-grafomotricidade.md`: 2× `[[bretz-2025-tracado-pre-escolar...]]` → `[[web-bretz-2025-tracado-pre-escolar...]]`
+  - `pesquisa/metodologia.md`: `(decisão em [[decisoes/]])` → `(decisão em ADR futura — ver [[index]] § Decisões)`
+  - `fontes/pdf-leitura-escrita-interdisciplinar.md`: `[[Giasson]]` → `[[giasson|Giasson]]` (portabilidade case-insensitive)
+- **[[index]] atualizado**: novas entradas em "Cluster engajamento (afetivo)" ([[engajamento]], [[autoconceito-leitor]]), "Linguagem e letramento" ([[educacao-infantil]]), e "Pessoas" ([[giasson]]).
+- **Estado final do lint**: zero wikilinks quebrados reais. Os warnings remanescentes do script estrito são todos **falsos positivos**:
+  - SPEC-XX aliases (resolve via frontmatter no Obsidian) — P2 do relatório
+  - Path-form wikilinks (`engenharia/mascote`, `pesquisa/metodologia` etc) — convenção a padronizar (P2 do relatório)
+  - Citações textuais dos próprios bugs no log.md e lint/2026-06-13.md — documentação histórica, não devem ser flagged
+- **Itens P2/P3 não tratados nesta rodada** (registrados no relatório [[lint/2026-06-13]] para revisão futura):
+  - Padronizar convenção de wikilinks (basename vs path)
+  - Adicionar `|SPEC-XX` em 9 referências cruzadas entre specs
+  - Atualizar §6 do schema (`CLAUDE.md`) mencionando `tipo: spec` formalmente
+  - Avaliar tipo `documento`/`tracker` para `engenharia/*` e `pesquisa/*`
+
+## [2026-06-13] schema + refactor | P2/P3 do lint aplicados
+
+- **CLAUDE.md atualizado**:
+  - **§6** ganhou dois tipos novos:
+    - `spec` — Especificação de task de engenharia em `wiki/engenharia/specs/`. Frontmatter adicional obrigatório (`id`, `adr_pai`, `depends_on`, `estimativa`, `status`) e seções (`## Critérios de aceitação`, `## Plano de verificação`, `## Rastreabilidade pedagógica`).
+    - `documento` — Tracker vivo de pesquisa ou engenharia (`wiki/pesquisa/`, `wiki/engenharia/`), separando-os do guarda-chuva `meta` que ficou reservado para páginas-âncora (index, log, lint, sobre-o-projeto, problematica).
+  - **§7** ganhou diretrizes de wikilinks: (a) preferir basename a path (`[[mascote]]` em vez de `[[engenharia/mascote]]`); (b) usar display form `[[slug|Display]]` quando o nome exibido difere do slug, em vez de depender de aliases do frontmatter.
+- **6 páginas migradas `tipo: meta` → `tipo: documento`**: `engenharia/arquitetura.md`, `engenharia/integracao-elevenlabs.md`, `engenharia/mascote.md`, `pesquisa/cronograma.md`, `pesquisa/metodologia.md`, `pesquisa/revisao-literatura.md`.
+- **Wikilinks path-form → basename**: 6 slugs convertidos em todos os arquivos do wiki (exceto `log.md` e `lint/2026-06-13.md` que citam o problema textualmente). Substituições aplicadas via `sed -i` com `find -exec`:
+  - `[[engenharia/arquitetura]]` → `[[arquitetura]]`
+  - `[[engenharia/integracao-elevenlabs]]` → `[[integracao-elevenlabs]]`
+  - `[[engenharia/mascote]]` → `[[mascote]]`
+  - `[[pesquisa/cronograma]]` → `[[cronograma]]`
+  - `[[pesquisa/metodologia]]` → `[[metodologia]]`
+  - `[[pesquisa/revisao-literatura]]` → `[[revisao-literatura]]`
+- **SPEC-XX → display form**: 9 referências entre specs convertidas para portabilidade fora do Obsidian:
+  - `[[SPEC-01]]` → `[[spec-viewport-touch-action|SPEC-01]]`
+  - `[[SPEC-04]]` → `[[spec-letter-tracer-base|SPEC-04]]` (4 ocorrências)
+  - `[[SPEC-05]]` → `[[spec-letter-tracer-validacao|SPEC-05]]` (2 ocorrências)
+  - `[[SPEC-06]]` → `[[spec-letter-tracer-feedback-visual|SPEC-06]]`
+  - `[[SPEC-08]]` → `[[spec-perfil-aluno-store|SPEC-08]]`
+  - `[[SPEC-20]]` → `[[spec-supabase-telemetria-schema|SPEC-20]]`
+- **Lint pós-correção**: **zero wikilinks quebrados reais**. Os 26 warnings remanescentes do grep estrito são todos citações textuais nos arquivos `log.md` e `lint/2026-06-13.md` (documentação histórica dos problemas como exemplos) — não devem ser flagged em futuros lints.
+- **Schema agora cobre todo o vocabulário em uso**: 8 tipos formais (`fonte`, `conceito`, `entidade`, `decisao`, `spec`, `documento`, `sintese`, `meta`).

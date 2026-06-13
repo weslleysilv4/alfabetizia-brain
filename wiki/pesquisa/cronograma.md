@@ -1,5 +1,5 @@
 ---
-tipo: meta
+tipo: documento
 titulo: Cronograma
 dominio: pesquisa
 status: stub
@@ -26,6 +26,6 @@ _Pendente._
 ## Próximas ações
 
 1. ~~Ingerir `fontes/pdf/Alfabetiza-IA - Weslley Silva.pdf` para preencher `[[problematica]]`.~~ **Feito em 2026-06-12** ([[log]]).
-2. Coletar fontes da revisão de literatura em `fontes/` (prioridades em [[pesquisa/revisao-literatura]]).
+2. Coletar fontes da revisão de literatura em `fontes/` (prioridades em [[revisao-literatura]]).
 3. Primeira decisão técnica registrada — agora destravada, pois [[problematica]] está preenchida (ver `[[CLAUDE]]` §14).
-4. Definir instrumento de medida, duração de sessões e critérios de engajamento/retenção para [[pesquisa/metodologia]] (lacunas registradas).
+4. Definir instrumento de medida, duração de sessões e critérios de engajamento/retenção para [[metodologia]] (lacunas registradas).

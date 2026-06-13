@@ -19,7 +19,7 @@ aliases: [SPEC-06]
 
 ## Contexto
 
-[[SPEC-04]] captura stroke. [[SPEC-05]] valida. Esta spec **fecha o loop visual** — a criança vê em tempo real se está dentro ou fora do gabarito. A [[interacao-tactil-tracado-pontilhado]] determina: cor verde se próximo, amarelo intermediário, vermelho longe. Animação suave de conclusão ao acertar.
+[[spec-letter-tracer-base|SPEC-04]] captura stroke. [[spec-letter-tracer-validacao|SPEC-05]] valida. Esta spec **fecha o loop visual** — a criança vê em tempo real se está dentro ou fora do gabarito. A [[interacao-tactil-tracado-pontilhado]] determina: cor verde se próximo, amarelo intermediário, vermelho longe. Animação suave de conclusão ao acertar.
 
 Caminho crítico.
 

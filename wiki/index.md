@@ -81,6 +81,7 @@ Catálogo navegável de todas as páginas do wiki. Atualizado pelo Claude a cada
 - [[linguagem-oral]] — base para a escrita
 - [[letramento]] — uso social da escrita (3º pilar Cap 21)
 - [[leitura-compartilhada]] — prática adulto-criança
+- [[educacao-infantil]] — primeira etapa da Educação Básica (BNCC); faixa-alvo do MVP
 
 ### Preditores e avaliação
 
@@ -89,8 +90,10 @@ Catálogo navegável de todas as páginas do wiki. Atualizado pelo Claude a cada
 
 ### Cluster engajamento (afetivo)
 
+- [[engajamento]] — variável central da hipótese; 3 camadas (comportamental, afetivo, cognitivo)
 - [[motivacao-leitora]] — continuum motivacional (Cap 12)
 - [[autoestima-alfabetizacao]] — relação bidirecional (Cap 11)
+- [[autoconceito-leitor]] — identidade leitora específica (Cap 15, Andersen)
 - [[autoeficacia]] — crença na própria capacidade (Bandura)
 - [[gosto-pela-leitura]] — emoções narrativas e estéticas (Cap 15)
 
@@ -107,6 +110,7 @@ Catálogo navegável de todas as páginas do wiki. Atualizado pelo Claude a cada
 - [[ronei-guaresi]] — organizador
 - [[leonor-scliar-cabral]] — autora do Cap 1 (SSA)
 - [[maria-regina-maluf]] — autora do Cap 5
+- [[giasson]] — Jocelyne Giasson, modelo de leitura 1993 (texto × contexto × leitor)
 
 ### Instituições
 
@@ -125,17 +129,17 @@ Catálogo navegável de todas as páginas do wiki. Atualizado pelo Claude a cada
 
 ## Pesquisa
 
-- [[pesquisa/metodologia]] — desenho do estudo, participantes, instrumentos candidatos, procedimento, análise (atualizado)
-- [[pesquisa/revisao-literatura]] — síntese da literatura, agora organizada por tema (atualizado)
-- [[pesquisa/cronograma]] — marcos e deadlines do mestrado
+- [[metodologia]] — desenho do estudo, participantes, instrumentos candidatos, procedimento, análise (atualizado)
+- [[revisao-literatura]] — síntese da literatura, agora organizada por tema (atualizado)
+- [[cronograma]] — marcos e deadlines do mestrado
 
 ---
 
 ## Engenharia
 
-- [[engenharia/arquitetura]] — stack, componentes, fluxo de dados
-- [[engenharia/mascote]] — design do dinossauro animado
-- [[engenharia/integracao-elevenlabs]] — uso de síntese de voz neural
+- [[arquitetura]] — stack, componentes, fluxo de dados
+- [[mascote]] — design do dinossauro animado
+- [[integracao-elevenlabs]] — uso de síntese de voz neural
 - `engenharia/prompts/` — prompts versionados (vazio)
 
 ### Specs do refactor (Fase 2 do plano de evolução)

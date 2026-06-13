@@ -56,7 +56,7 @@ A [[problematica]] aposta em "engajamento" como diferencial do MVP, mas não o d
 
 - O construto "engajamento" pode ser operacionalizado como **posição no continuum motivacional**.
 - O questionário de Passos (2018), com itens reescritos para o contexto mascote/IA, pode medir motivação intrínseca + extrínseca + ineditismo.
-- A narrativa lúdica do [[engenharia/mascote]] tem fundamento empírico — no estudo de Passos, personagens lúdicos (Família Compreensão) foram os itens mais bem avaliados em todas as dimensões.
+- A narrativa lúdica do [[mascote]] tem fundamento empírico — no estudo de Passos, personagens lúdicos (Família Compreensão) foram os itens mais bem avaliados em todas as dimensões.
 
 ## Conceitos relacionados
 

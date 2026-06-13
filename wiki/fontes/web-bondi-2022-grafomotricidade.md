@@ -59,7 +59,7 @@ Esse endosso, vindo de pesquisa peer-reviewed em desenvolvimento motor, **destra
 
 > "The onset of handwriting in school" marca transição crítica do desenvolvimento motor, com mudança de "desenho básico para representação visual realista".
 
-Isso é compatível com a sequência de [[bretz-2025-tracado-pre-escolar|Bretz (2025)]] que situa o início formal da caligrafia no kindergarten (~5 anos).
+Isso é compatível com a sequência de [[web-bretz-2025-tracado-pre-escolar|Bretz (2025)]] que situa o início formal da caligrafia no kindergarten (~5 anos).
 
 ### 3. Três clusters distintos
 
@@ -79,4 +79,4 @@ Fonte **refina sem contradizer**. Apoia a tese de que tablet é mídia legítima
 ## Páginas que referenciam esta fonte
 
 - [[grafomotricidade]]
-- [[bretz-2025-tracado-pre-escolar]] (cruzamento de faixa etária)
+- [[web-bretz-2025-tracado-pre-escolar]] (cruzamento de faixa etária)

@@ -40,7 +40,7 @@ A [[pna-2019]] (Política Nacional de Alfabetização, Brasil/MEC) reproduz a Co
 A Corda é o mapa que permite localizar o que o Alfabetiza-IA cobre e o que não cobre:
 
 - O foco do MVP está no fio **decodificação** + **consciência fonológica** da trança inferior — via [[sintese-de-voz-neural]] e [[associacao-fonema-grafema-objeto]].
-- A narrativa lúdica do [[engenharia/mascote]] e as imagens geradas alimentam parcialmente a trança superior (vocabulário, conhecimento prévio, estruturas da língua).
+- A narrativa lúdica do [[mascote]] e as imagens geradas alimentam parcialmente a trança superior (vocabulário, conhecimento prévio, estruturas da língua).
 - Fios não cobertos (raciocínio verbal, fluência avançada) devem ser explicitados como fora do escopo desta etapa.
 
 ## Lacunas

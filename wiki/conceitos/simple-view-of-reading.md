@@ -27,7 +27,7 @@ A [[pna-2019]] reproduz a Corda como referência oficial brasileira (p. 29 do PN
 
 ## Relevância para o projeto
 
-A hipótese da [[problematica]] foca em **um dos dois subconjuntos** — o reconhecimento de palavras, via [[associacao-fonema-grafema-objeto]]. A Simple View esclarece que isso é **condição necessária mas não suficiente** para a leitura compreensiva — o canal vocabulário/conhecimento prévio precisa ser alimentado em paralelo. Implicação: a narrativa lúdica do mascote ([[engenharia/mascote]]) e a imagem geradas pela IA contribuem para o lado da [[compreensao-leitora]], não apenas para o reconhecimento de palavras.
+A hipótese da [[problematica]] foca em **um dos dois subconjuntos** — o reconhecimento de palavras, via [[associacao-fonema-grafema-objeto]]. A Simple View esclarece que isso é **condição necessária mas não suficiente** para a leitura compreensiva — o canal vocabulário/conhecimento prévio precisa ser alimentado em paralelo. Implicação: a narrativa lúdica do mascote ([[mascote]]) e a imagem geradas pela IA contribuem para o lado da [[compreensao-leitora]], não apenas para o reconhecimento de palavras.
 
 ## Lacunas
 

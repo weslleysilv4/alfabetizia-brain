@@ -132,7 +132,7 @@ Conceitos centrais:
 
 A autora **não usa Paivio (dual coding) nem Mayer** explicitamente — sustenta a abordagem multissensorial via Girolami-Boulinier + Odisho, com referência a Emig, Paradis, Grabe, Sinclair, Scliar-Cabral.
 
-**Aplicação direta**: justifica teoricamente a tríade do Alfabetiza-IA — [[sintese-de-voz-neural]] (auditivo, equivale à leitura indireta), imagem (visual), [[engenharia/mascote]] animado (cinestésico, substituto/complemento do "desenho no ar"). A narrativa do mascote opera como ancoragem contextual para recuperação posterior.
+**Aplicação direta**: justifica teoricamente a tríade do Alfabetiza-IA — [[sintese-de-voz-neural]] (auditivo, equivale à leitura indireta), imagem (visual), [[mascote]] animado (cinestésico, substituto/complemento do "desenho no ar"). A narrativa do mascote opera como ancoragem contextual para recuperação posterior.
 
 ## Cap 11 — A leitura de si: autoestima infantil e alfabetização (Knupp, Maciel, Correa, Spinillo, p. 315–336)
 
@@ -145,7 +145,7 @@ Operacionaliza parte do construto "engajamento" da [[problematica]] via [[autoes
 - "Acreditar em suas capacidades para aprender favorece a motivação e o engajamento" (p. 315–336).
 - Referências: Piaget 1990/2004; Vygotsky 1991/2010; Bruner 1976; Bandura via Schunk & Pajares 2002.
 
-**Aplicação direta**: o [[engenharia/mascote]] dinossauro pode operar como "proxy de adulto acolhedor" — aceitação incondicional, celebração de avanços incrementais, contexto lúdico que reduz ansiedade. Justifica a presença do personagem como mediador afetivo, não decorativo.
+**Aplicação direta**: o [[mascote]] dinossauro pode operar como "proxy de adulto acolhedor" — aceitação incondicional, celebração de avanços incrementais, contexto lúdico que reduz ansiedade. Justifica a presença do personagem como mediador afetivo, não decorativo.
 
 ## Cap 12 — Motivação como componente para o ensino da compreensão de leitura (Silvano & Godoy, p. 337–366)
 
@@ -156,7 +156,7 @@ Operacionaliza outra parcela do "engajamento": **[[motivacao-leitora]]** dentro 
 - "Quando existe motivação prévia para ler um texto, consequentemente, o leitor terá mais atenção ao lê-lo e, assim, compreenderá melhor o texto" (p. 337–366).
 - Apresenta o **Programa "Aprender a compreender torna mais fácil o saber"** (Viana et al. 2010, Univ. do Minho), adaptado Brasil-Portugal, aplicado em 2018/2019 com 38 alunos de 3º e 4º anos em SC e PR.
 - **Instrumento de avaliação da motivação** (Passos 2018): questionário Likert-3 em três eixos — motivação intrínseca ("Gostei muito"/"Gostei"/"Não gostei"), extrínseca ("Ajudou muito"/"Ajudou"/"Não ajudou") e ineditismo ("Foi novidade"/"Já fiz atividade como esta"). **Altamente adaptável para o Alfabetiza-IA** com itens reescritos para o contexto mascote/IA.
-- Modelo de [[Giasson]] (1993): texto × contexto (social, físico, psicológico) × leitor.
+- Modelo de [[giasson|Giasson]] (1993): texto × contexto (social, físico, psicológico) × leitor.
 
 **Aplicação direta**: o "engajamento" da hipótese pode ser operacionalizado como posição no continuum motivacional, medido via questionário Likert-3 adaptado de Passos (2018).
 
@@ -205,7 +205,7 @@ Crítico para o projeto: descreve estudo de caso pré/pós com instrumento [[ins
 
 ## Cap 18 — Avaliação educacional (Koltermann & Salles, p. 500–521)
 
-Capítulo-âncora para a [[pesquisa/metodologia]]. Apresenta critérios de seleção/construção de instrumentos e catálogo de avaliações disponíveis em PT-BR.
+Capítulo-âncora para a [[metodologia]]. Apresenta critérios de seleção/construção de instrumentos e catálogo de avaliações disponíveis em PT-BR.
 
 **Tipologia da avaliação** (Santos 2008):
 - **Formativa** (*assessment for learning*): interativa, com feedback, durante a aprendizagem.
@@ -301,8 +301,8 @@ Esta seção será preenchida pelos derivados criados nesta ingestão (ver [[log
 - [[associacao-fonema-grafema-objeto]] (atualizada)
 - [[aprendizagem-multissensorial]] (atualizada)
 - [[sintese-de-voz-neural]] (atualizada)
-- [[pesquisa/revisao-literatura]] (atualizada)
-- [[pesquisa/metodologia]] (atualizada)
+- [[revisao-literatura]] (atualizada)
+- [[metodologia]] (atualizada)
 - [[vera-wannmacher-pereira]], [[ana-paula-rigatti-scherer]], [[rosangela-gabriel]], [[ronei-guaresi]]
 - [[leonor-scliar-cabral]], [[maria-regina-maluf]]
 - [[aletra]], [[ciencia-para-educacao]], [[editora-fonema-grafema]]

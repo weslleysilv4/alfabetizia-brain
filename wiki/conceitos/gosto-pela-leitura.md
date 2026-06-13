@@ -47,7 +47,7 @@ Critério transversal: ampla disponibilização de obras com **qualidade estéti
 
 ## Relevância para o projeto
 
-A narrativa lúdica do [[engenharia/mascote]] tem fundamento como **mecanismo causal** (não decorativo) para formar gosto pela leitura na primeira infância. Os critérios da matriz de Andersen são importáveis para o pré/pós-teste qualitativo do Alfabetiza-IA — em particular as observações sobre engajamento durante o uso e interesse por novas atividades depois.
+A narrativa lúdica do [[mascote]] tem fundamento como **mecanismo causal** (não decorativo) para formar gosto pela leitura na primeira infância. Os critérios da matriz de Andersen são importáveis para o pré/pós-teste qualitativo do Alfabetiza-IA — em particular as observações sobre engajamento durante o uso e interesse por novas atividades depois.
 
 ## Conceitos relacionados
 

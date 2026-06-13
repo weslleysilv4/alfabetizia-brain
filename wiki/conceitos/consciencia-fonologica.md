@@ -49,7 +49,7 @@ Marques & Naschold (Cap 16) confirmam que canções com versos rimados "abre[m] 
 
 ## Relevância para o projeto
 
-A hipótese de trabalho da [[problematica]] aposta que estímulos auditivos de alta qualidade — viabilizados por [[sintese-de-voz-neural]] via [[elevenlabs]] — fortalecem essa capacidade ao expor a criança a fonemas com pronúncia consistente. A qualidade fonética da voz do mascote ([[engenharia/mascote]], [[engenharia/integracao-elevenlabs]]) deriva diretamente desse requisito. O cluster engajamento ([[motivacao-leitora]], [[autoestima-alfabetizacao]], [[gosto-pela-leitura]]) sustenta a aposta complementar da narrativa lúdica.
+A hipótese de trabalho da [[problematica]] aposta que estímulos auditivos de alta qualidade — viabilizados por [[sintese-de-voz-neural]] via [[elevenlabs]] — fortalecem essa capacidade ao expor a criança a fonemas com pronúncia consistente. A qualidade fonética da voz do mascote ([[mascote]], [[integracao-elevenlabs]]) deriva diretamente desse requisito. O cluster engajamento ([[motivacao-leitora]], [[autoestima-alfabetizacao]], [[gosto-pela-leitura]]) sustenta a aposta complementar da narrativa lúdica.
 
 ## Conceitos relacionados
 

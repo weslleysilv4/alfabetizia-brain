@@ -98,7 +98,7 @@ Cada conceito invocado tem cadeia explícita:
 **Negativas/Custos:**
 - Duplica trabalho de design e conteúdo no MVP: dois conjuntos de telas, dois tipos de minijogos, dois fluxos de avaliação.
 - Requer perfil/onboarding por criança (idade, prontidão). Implica decisão técnica subsequente sobre como inferir prontidão (auto-declaração, observação inicial, ambos).
-- Introduz necessidade de protocolo pré/pós-teste **por modo**, complexificando a metodologia (ver [[pesquisa/metodologia]]).
+- Introduz necessidade de protocolo pré/pós-teste **por modo**, complexificando a metodologia (ver [[metodologia]]).
 
 **Implicações para outras decisões (encadeamento):**
 - Esta decisão **destrava** as ADRs subsequentes: `dispositivo-alvo-tablet-touch`, `interacao-tactil-tracado-pontilhado` (só faz sentido no modo traçar), `fluxo-apresentacao-modo-jogos-de-som`, `fluxo-apresentacao-palavra-modo-tracar`.

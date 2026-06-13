@@ -36,7 +36,7 @@ A compreensão emerge da interação entre três componentes ([[pdf-leitura-escr
 
 ## Relevância para o projeto
 
-A [[problematica]] do projeto não tem como foco direto a compreensão leitora — a hipótese centra-se em [[reconhecimento-de-palavras]] via [[associacao-fonema-grafema-objeto]]. Mesmo assim, a narrativa lúdica do [[engenharia/mascote]] e as imagens geradas por IA alimentam vocabulário e conhecimento prévio, contribuindo para essa trança. Importante explicitar no escopo o que o MVP cobre e o que não cobre.
+A [[problematica]] do projeto não tem como foco direto a compreensão leitora — a hipótese centra-se em [[reconhecimento-de-palavras]] via [[associacao-fonema-grafema-objeto]]. Mesmo assim, a narrativa lúdica do [[mascote]] e as imagens geradas por IA alimentam vocabulário e conhecimento prévio, contribuindo para essa trança. Importante explicitar no escopo o que o MVP cobre e o que não cobre.
 
 ## Lacunas
 

@@ -38,7 +38,7 @@ Autoeficácia regula:
 
 ## Relevância para o projeto
 
-A hipótese da [[problematica]] aposta em "engajamento" — autoeficácia é uma das peças desse construto. O [[engenharia/mascote]] pode atuar como regulador de autoeficácia: cada interação bem-sucedida com o mascote sinaliza "você consegue, vamos de novo". A sucessão de pequenas vitórias incrementais alimenta a crença de capacidade.
+A hipótese da [[problematica]] aposta em "engajamento" — autoeficácia é uma das peças desse construto. O [[mascote]] pode atuar como regulador de autoeficácia: cada interação bem-sucedida com o mascote sinaliza "você consegue, vamos de novo". A sucessão de pequenas vitórias incrementais alimenta a crença de capacidade.
 
 Ver também: [[motivacao-leitora]], [[autoestima-alfabetizacao]], [[gosto-pela-leitura]] — cluster afetivo que sustenta empiricamente a hipótese de engajamento.
 

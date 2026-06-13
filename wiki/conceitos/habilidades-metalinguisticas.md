@@ -35,7 +35,7 @@ Capacidade de refletir sobre os processos linguísticos próprios — tratar a l
 
 ## Relevância para o projeto
 
-Na faixa 4–6 anos do projeto, o trabalho metalinguístico deve ser lúdico (jogos com sons, rimas, segmentação), conforme Maluf. O [[engenharia/mascote]] pode mediar essas atividades — proposta de tarefas, celebração de descobertas, repetição.
+Na faixa 4–6 anos do projeto, o trabalho metalinguístico deve ser lúdico (jogos com sons, rimas, segmentação), conforme Maluf. O [[mascote]] pode mediar essas atividades — proposta de tarefas, celebração de descobertas, repetição.
 
 ## Lacunas
 

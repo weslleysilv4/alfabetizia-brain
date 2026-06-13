@@ -29,16 +29,16 @@ Cada exposição multissensorial do MVP (TTS + grafema em tela + imagem) é, em 
 ## Operacionalização no MVP
 
 - **Fonema** → vocalizado pelo mascote via [[sintese-de-voz-neural]] ([[elevenlabs]]).
-- **Grafema** → renderizado em tela (componente React; ver [[engenharia/arquitetura]]).
-- **Objeto** → imagem gerada por IA ou catálogo pré-gerado (decisão aberta em [[engenharia/arquitetura]]).
-- **Mediação lúdica** → conduzida pelo [[engenharia/mascote]] dinossauro.
+- **Grafema** → renderizado em tela (componente React; ver [[arquitetura]]).
+- **Objeto** → imagem gerada por IA ou catálogo pré-gerado (decisão aberta em [[arquitetura]]).
+- **Mediação lúdica** → conduzida pelo [[mascote]] dinossauro.
 
 ## Operacionalização na pesquisa
 
 - Pré-teste mede a associação antes da intervenção (linha de base).
 - Intervenção: uso do app por período definido.
 - Pós-teste repete a medição.
-- A variação serve como indicador preliminar do efeito ([[pesquisa/metodologia]]).
+- A variação serve como indicador preliminar do efeito ([[metodologia]]).
 
 ## Instrumentos candidatos (Cap 16, Cap 18)
 
@@ -46,7 +46,7 @@ Cada exposição multissensorial do MVP (TTS + grafema em tela + imagem) é, em 
 - **DEST-2** (Matta & Befi-Lopes, 2015) — 4;6–6;5 anos, faixa-alvo do MVP.
 - **Tarefa de Reconhecimento de Letras** (Justi, Cunha & Justi, 2020) — Educação Infantil.
 
-Ver [[pesquisa/metodologia]].
+Ver [[metodologia]].
 
 ## Lacunas
 

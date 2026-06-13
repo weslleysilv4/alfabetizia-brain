@@ -19,7 +19,7 @@ aliases: [SPEC-21]
 
 ## Contexto
 
-[[SPEC-20]] entrega o schema. Esta spec entrega o **cliente** no app: hook React, fila de eventos, retry com backoff em caso de erro, e integração nos pontos de captura (LetterTracer e minijogos de som).
+[[spec-supabase-telemetria-schema|SPEC-20]] entrega o schema. Esta spec entrega o **cliente** no app: hook React, fila de eventos, retry com backoff em caso de erro, e integração nos pontos de captura (LetterTracer e minijogos de som).
 
 ## Objetivo
 

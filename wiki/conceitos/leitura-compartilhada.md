@@ -32,7 +32,7 @@ Em sociedades letradas, expõe a criança a "ambientes em que a leitura e a escr
 
 ## Relevância para o projeto
 
-O [[engenharia/mascote]] do Alfabetiza-IA opera analogamente a um adulto mediador — narra, propõe atividades, comenta. Em famílias sem rotina de leitura compartilhada, o MVP pode ser uma forma de introduzir essa prática indiretamente. Vale explorar:
+O [[mascote]] do Alfabetiza-IA opera analogamente a um adulto mediador — narra, propõe atividades, comenta. Em famílias sem rotina de leitura compartilhada, o MVP pode ser uma forma de introduzir essa prática indiretamente. Vale explorar:
 
 - A narrativa do mascote inclui perguntas/comentários típicos da leitura compartilhada?
 - O design encoraja o adulto a participar (não substitui), ou opera como substituto?

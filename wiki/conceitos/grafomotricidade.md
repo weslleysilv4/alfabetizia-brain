@@ -13,11 +13,11 @@ aliases: [habilidades grafomotoras, graphomotor skills, grafo-motor]
 
 # Grafomotricidade
 
-Subconjunto especializado das habilidades motoras finas relacionado ao uso de instrumentos de escrita — lápis, caneta, giz, dedo ou caneta digital sobre uma superfície (papel ou tela). [[bondi-2022|Bondi et al. (2022)]] caracteriza grafomotricidade como:
+Subconjunto especializado das habilidades motoras finas relacionado ao uso de instrumentos de escrita — lápis, caneta, giz, dedo ou caneta digital sobre uma superfície (papel ou tela). [[web-bondi-2022-grafomotricidade|Bondi et al. (2022)]] caracteriza grafomotricidade como:
 
 > "Special tool-related fine motor skills [resultantes de] an integrated input of visual and motor modalities (eye–hand coordination) during precise, small-scale movements" (Bondi et al., 2022).
 
-A grafomotricidade integra **percepção visual** (reconhecer a forma-alvo), **coordenação olho-mão** (orientar o instrumento ao longo da forma) e **controle motor de precisão em escala pequena** (manter o traço dentro de tolerância espacial). [[bretz-2025-tracado-pre-escolar|Bretz (2025)]] reforça que ela emerge ao longo de uma sequência desenvolvimental que vai dos rabiscos não-representacionais (3 anos) até a escrita formal (≥5 anos).
+A grafomotricidade integra **percepção visual** (reconhecer a forma-alvo), **coordenação olho-mão** (orientar o instrumento ao longo da forma) e **controle motor de precisão em escala pequena** (manter o traço dentro de tolerância espacial). [[web-bretz-2025-tracado-pre-escolar|Bretz (2025)]] reforça que ela emerge ao longo de uma sequência desenvolvimental que vai dos rabiscos não-representacionais (3 anos) até a escrita formal (≥5 anos).
 
 ## Relação com motor fino e pré-escrita
 
@@ -27,7 +27,7 @@ Grafomotricidade **não é equivalente** a motor fino. Bondi et al. distinguem t
 2. **Motor control** — controle voluntário do movimento (precisão, força, timing).
 3. **Graphomotor skills** — habilidade específica de coordenar movimento + visão para produzir traços com instrumento de escrita.
 
-Motor fino é **pré-requisito** da grafomotricidade. [[bretz-2025-tracado-pre-escolar|Bretz (2025)]] alerta:
+Motor fino é **pré-requisito** da grafomotricidade. [[web-bretz-2025-tracado-pre-escolar|Bretz (2025)]] alerta:
 
 > "Activities like rolling Play-Doh, lacing beads, or using tweezers help build hand strength and coordination — key precursors to writing" (Bretz, 2025).
 

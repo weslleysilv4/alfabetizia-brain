@@ -1,5 +1,5 @@
 ---
-tipo: meta
+tipo: documento
 titulo: Arquitetura
 dominio: engenharia
 status: stub
@@ -19,7 +19,7 @@ aliases: [stack]
 Conhecido a priori ([[pdf-alfabetiza-ia-parte-1]], p. 1):
 
 - Aplicação **web em React**.
-- [[sintese-de-voz-neural]] via [[elevenlabs]] ([[engenharia/integracao-elevenlabs]]).
+- [[sintese-de-voz-neural]] via [[elevenlabs]] ([[integracao-elevenlabs]]).
 - Geração de imagens por [[ia-generativa]] (fornecedor a decidir).
 
 Demais escolhas (hospedagem, persistência, backend) — a definir após primeira decisão registrada.
@@ -29,8 +29,8 @@ Demais escolhas (hospedagem, persistência, backend) — a definir após primeir
 _Pendente._ Esperados:
 
 - Camada de UI lúdica (componentes React).
-- [[engenharia/mascote]] — personagem animado (dinossauro).
-- Módulo de áudio (TTS via [[engenharia/integracao-elevenlabs]]).
+- [[mascote]] — personagem animado (dinossauro).
+- Módulo de áudio (TTS via [[integracao-elevenlabs]]).
 - Módulo de imagem (geração e/ou catálogo) — operacionaliza o "objeto" da [[associacao-fonema-grafema-objeto]].
 - Camada de progressão pedagógica (sequência de fonemas/grafemas).
 
@@ -46,5 +46,5 @@ _Lista de questões em aberto que viram operações Decide quando o contexto est
 - Geração de imagens: on-demand ou catálogo pré-gerado?
 - Backend ou puramente client-side?
 - Como persistir progresso da criança?
-- Voz do mascote: única ou variável? (cruzar com [[engenharia/integracao-elevenlabs]])
+- Voz do mascote: única ou variável? (cruzar com [[integracao-elevenlabs]])
 - Sequência de fonemas: ordem (frequência? facilidade articulatória? BNCC?) e número de pares no MVP.

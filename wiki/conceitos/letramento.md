@@ -37,7 +37,7 @@ Cap 7 (Yates & Marasca) menciona o **letramento familiar** como fator ambiental 
 
 ## Relevância para o projeto
 
-A [[problematica]] foca no código (alfabetização) e não explicitamente no uso social (letramento). A narrativa lúdica do [[engenharia/mascote]] e o contexto de uso doméstico do MVP introduzem prática situada de leitura — operam parcialmente sobre o letramento. Vale explicitar no escopo se o projeto pretende ou não medir efeitos de letramento.
+A [[problematica]] foca no código (alfabetização) e não explicitamente no uso social (letramento). A narrativa lúdica do [[mascote]] e o contexto de uso doméstico do MVP introduzem prática situada de leitura — operam parcialmente sobre o letramento. Vale explicitar no escopo se o projeto pretende ou não medir efeitos de letramento.
 
 ## Lacunas
 

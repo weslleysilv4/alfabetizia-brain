@@ -16,7 +16,7 @@ Fornecedor de [[sintese-de-voz-neural]] (TTS) escolhido no PDF Parte I como tecn
 
 ## Papel no projeto
 
-Responsável pela voz do mascote ([[engenharia/mascote]]). Detalhes operacionais (voz escolhida, plano da API, caching, geração on-demand vs. pré-renderizada, garantias de pronúncia em PT-BR) ficam em [[engenharia/integracao-elevenlabs]] e em decisões futuras (`wiki/decisoes/`).
+Responsável pela voz do mascote ([[mascote]]). Detalhes operacionais (voz escolhida, plano da API, caching, geração on-demand vs. pré-renderizada, garantias de pronúncia em PT-BR) ficam em [[integracao-elevenlabs]] e em decisões futuras (`wiki/decisoes/`).
 
 ## Lacunas
 

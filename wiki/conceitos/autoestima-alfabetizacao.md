@@ -44,7 +44,7 @@ Autoestima é construção social, formada nas relações com **adultos signific
 
 ## Relevância para o projeto
 
-O [[engenharia/mascote]] dinossauro pode operar como **proxy de adulto acolhedor** ([[pdf-leitura-escrita-interdisciplinar]], Cap 11):
+O [[mascote]] dinossauro pode operar como **proxy de adulto acolhedor** ([[pdf-leitura-escrita-interdisciplinar]], Cap 11):
 
 - Aceitação incondicional — não julga, não frustra expectativas, reconhece tentativas.
 - Mediador de experiências de sucesso — transforma erros em "etapas lúdicas".

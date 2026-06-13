@@ -19,7 +19,7 @@ aliases: [SPEC-07]
 
 ## Contexto
 
-[[SPEC-04]] e [[SPEC-05]] consomem `pathData` e `samplePoints` para cada grafema. Esta spec entrega o **corpus inicial de SVG paths curados** para as letras dos blocos 1–3 da [[progressao-curricular-fonemas-palavras]]: A, E, I, O, U + M, P, B, T, D, L, N, F, V (5 vogais + 9 consoantes = 14 letras maiúsculas).
+[[spec-letter-tracer-base|SPEC-04]] e [[spec-letter-tracer-validacao|SPEC-05]] consomem `pathData` e `samplePoints` para cada grafema. Esta spec entrega o **corpus inicial de SVG paths curados** para as letras dos blocos 1–3 da [[progressao-curricular-fonemas-palavras]]: A, E, I, O, U + M, P, B, T, D, L, N, F, V (5 vogais + 9 consoantes = 14 letras maiúsculas).
 
 ## Objetivo
 

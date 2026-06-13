@@ -48,7 +48,7 @@ A hipótese da [[problematica]] postula que **áudio de alta qualidade + reforç
 
 - **[[sintese-de-voz-neural]]** = canal auditivo (imagem acústica correta — equivale à "leitura indireta" de Girolami-Boulinier).
 - **Imagem + grafema em tela** = canal visual.
-- **[[engenharia/mascote]] animado** = canal cinestésico (substitui/complementa o "desenho no ar").
+- **[[mascote]] animado** = canal cinestésico (substitui/complementa o "desenho no ar").
 - **Narrativa lúdica** = ancoragem contextual para a recuperação.
 
 ## Conceitos relacionados

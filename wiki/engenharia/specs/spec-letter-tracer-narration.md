@@ -19,7 +19,7 @@ aliases: [SPEC-13]
 
 ## Contexto
 
-[[SPEC-04]]–[[SPEC-06]] entregam o LetterTracer com captura, validação e feedback visual. A [[feedback-de-voz-incentivo]] e a [[fluxo-apresentacao-palavra-modo-tracar]] exigem que **a voz do Dino** acompanhe o fluxo: Dino convida ao traço → criança traça → Dino comemora ou encoraja. Esta spec entrega o **acoplamento sem race conditions** entre estado visual e fila de áudio.
+[[spec-letter-tracer-base|SPEC-04]]–[[spec-letter-tracer-feedback-visual|SPEC-06]] entregam o LetterTracer com captura, validação e feedback visual. A [[feedback-de-voz-incentivo]] e a [[fluxo-apresentacao-palavra-modo-tracar]] exigem que **a voz do Dino** acompanhe o fluxo: Dino convida ao traço → criança traça → Dino comemora ou encoraja. Esta spec entrega o **acoplamento sem race conditions** entre estado visual e fila de áudio.
 
 Caminho crítico.
 

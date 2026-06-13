@@ -36,10 +36,10 @@ Motivação derivada (p. 1):
 
 Operacionalização:
 
-- **Estímulo auditivo de alta qualidade** → [[sintese-de-voz-neural]] via [[elevenlabs]] ([[engenharia/integracao-elevenlabs]]).
-- **Reforço visual** → grafemas em tela + imagens geradas por [[ia-generativa]] ([[engenharia/arquitetura]]).
-- **Narrativa lúdica com personagem** → [[engenharia/mascote]] (dinossauro animado).
-- **Comparação com materiais estáticos** → operacionalizada via desenho pré/pós-teste ([[pesquisa/metodologia]]).
+- **Estímulo auditivo de alta qualidade** → [[sintese-de-voz-neural]] via [[elevenlabs]] ([[integracao-elevenlabs]]).
+- **Reforço visual** → grafemas em tela + imagens geradas por [[ia-generativa]] ([[arquitetura]]).
+- **Narrativa lúdica com personagem** → [[mascote]] (dinossauro animado).
+- **Comparação com materiais estáticos** → operacionalizada via desenho pré/pós-teste ([[metodologia]]).
 
 ---
 
@@ -75,7 +75,7 @@ Conceitos âncora invocados em [[pdf-alfabetiza-ia-parte-1]] (p. 1):
 - [[associacao-fonema-grafema-objeto]] — foco da intervenção.
 - [[aprendizagem-multissensorial]] — estratégia (integração som–imagem).
 
-Lacuna: a fonte-semente cita esses construtos **sem referências bibliográficas explícitas**. Literatura primária (ciência da leitura nacional e internacional) deve ser ingerida na sequência ([[pesquisa/revisao-literatura]]).
+Lacuna: a fonte-semente cita esses construtos **sem referências bibliográficas explícitas**. Literatura primária (ciência da leitura nacional e internacional) deve ser ingerida na sequência ([[revisao-literatura]]).
 
 ---
 
@@ -141,7 +141,7 @@ A fonte-semente não descrevia o instrumento ("Lacuna a fechar antes da Parte II
 - **DEST-2** (Matta & Befi-Lopes, 2015) — candidato secundário, faixa 4;6–6;5 anos.
 - **Protocolo próprio mínimo** combinando 4 [[preditores-alfabetizacao]] + outputs (Cap 2 + Cap 18).
 
-Detalhes em [[pesquisa/metodologia]].
+Detalhes em [[metodologia]].
 
 ### 4. Preditores da alfabetização — operacionalização
 
@@ -166,7 +166,7 @@ E facilitadores complementares: [[linguagem-oral]], contato com a escrita, proce
 
 ### 6. Multissensorial — fundamentação refinada
 
-A fonte-semente fala em "canais auditivo e visual integrados". Cap 9 (Pinto) amplia para a **tríade canônica**: visão + audição + **cinestesia/tato**. O [[engenharia/mascote]] pode operar como canal cinestésico (analogia ao "desenho no ar" descrito por Girolami-Boulinier).
+A fonte-semente fala em "canais auditivo e visual integrados". Cap 9 (Pinto) amplia para a **tríade canônica**: visão + audição + **cinestesia/tato**. O [[mascote]] pode operar como canal cinestésico (analogia ao "desenho no ar" descrito por Girolami-Boulinier).
 
 ### 7. Onde o livro NÃO ajuda
 
